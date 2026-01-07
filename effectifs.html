@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Effectifs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html" aria-current="page">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+<!-- RADIOS (tri/filtre) + <details>/<summary> : système de tri/filtre 'CSS only'. Les <input type='radio'> sont cachés (.sr-only) et le CSS utilise :checked pour afficher/ordonner. C’est hors cours (aide IA Claude / vidéos YouTube sur 'CSS-only tabs/filters'). -->
+
+
+  <!-- ===== RADIOS (doivent être SIBLINGS de <main> pour que le CSS marche) ===== -->
+  <!-- Tri -->
+  <input class="sr-only" type="radio" name="sort" id="sort-none" checked>
+  <input class="sr-only" type="radio" name="sort" id="sort-num">
+  <input class="sr-only" type="radio" name="sort" id="sort-name">
+  <input class="sr-only" type="radio" name="sort" id="sort-pos">
+
+  <!-- Filtre -->
+  <input class="sr-only" type="radio" name="gender" id="g-all" checked>
+  <input class="sr-only" type="radio" name="gender" id="g-men">
+  <input class="sr-only" type="radio" name="gender" id="g-women">
+
+  <!-- TOOLBAR : icône tri -->
+  <div class="container roster-toolbar">
+    <details class="sort-menu">
+      <summary class="sort-btn" aria-label="Trier et filtrer">
+        <svg class="sort-ic" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5h18M6 12h12M10 19h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="sort-text">Trier</span>
+      </summary>
+
+      <div class="sort-panel">
+        <div class="sort-block">
+          <div class="sort-title">Tri</div>
+          <label class="sort-opt" for="sort-none">Maquette</label>
+          <label class="sort-opt" for="sort-num">Numéro</label>
+          <label class="sort-opt" for="sort-name">Nom</label>
+          <label class="sort-opt" for="sort-pos">Poste</label>
+        </div>
+
+        <div class="sort-block">
+          <div class="sort-title">Afficher</div>
+          <label class="sort-opt" for="g-all">Tous</label>
+          <label class="sort-opt" for="g-men">Hommes</label>
+          <label class="sort-opt" for="g-women">Femmes</label>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <main class="roster-page">
+
+    <!-- ===================== EFFECTIF MASCULIN ===================== -->
+    <section class="section section-men">
+      <div class="container">
+        <div class="roster-head">
+          <div>
+            <h2 class="roster-title">EFFECTIF MASCULIN</h2>
+            <p class="roster-sub">Senior N1 — Saison 2025/2026</p>
+          </div>
+        </div>
+
+        <!-- ====== VUE MAQUETTE (groupée) ====== -->
+        <div class="roster-grouped">
+          <h3 class="roster-group-title">GARDIENS</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:1; --order-name:16; --order-pos:100001;">
+              <div class="player-ring"><img src="image/lucas-morel.png" alt="Lucas Morel" loading="lazy"></div>
+              <div class="player-tag"><span class="num">1</span><span class="pos">GB</span><span class="name">LUCAS MOREL</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:16; --order-name:8; --order-pos:100016;">
+              <div class="player-ring"><img src="image/simon-kidiaba.png" alt="Simon Kidiaba" loading="lazy"></div>
+              <div class="player-tag"><span class="num">16</span><span class="pos">GB</span><span class="name">SIMON KIDIABA</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:30; --order-name:14; --order-pos:100030;">
+              <div class="player-ring"><img src="image/theo-mavuba.png" alt="Théo Mavuba" loading="lazy"></div>
+              <div class="player-tag"><span class="num">30</span><span class="pos">GB</span><span class="name">THÉO MAVUBA</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">DÉFENSEURS</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:2; --order-name:17; --order-pos:200102;">
+              <div class="player-ring"><img src="image/isaac-mputu.png" alt="Isaac Mputu" loading="lazy"></div>
+              <div class="player-tag"><span class="num">2</span><span class="pos">DD</span><span class="name">ISAAC MPUTU</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:22; --order-name:1; --order-pos:200122;">
+              <div class="player-ring"><img src="image/jordan-amavi.png" alt="Jordan Amavi" loading="lazy"></div>
+              <div class="player-tag"><span class="num">22</span><span class="pos">DD</span><span class="name">JORDAN AMAVI</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:4; --order-name:21; --order-pos:200204;">
+              <div class="player-ring"><img src="image/mamadou-sakho.png" alt="Mamadou Sakho" loading="lazy"></div>
+              <div class="player-tag"><span class="num">4</span><span class="pos">DC</span><span class="name">MAMADOU SAKHO</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:5; --order-name:11; --order-pos:200205;">
+              <div class="player-ring"><img src="image/julien-lefevre.png" alt="Julien Lefevre" loading="lazy"></div>
+              <div class="player-tag"><span class="num">5</span><span class="pos">DC</span><span class="name">JULIEN LEFEVRE</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:13; --order-name:6; --order-pos:200213;">
+              <div class="player-ring"><img src="image/abdou-diallo.png" alt="Abdou Diallo" loading="lazy"></div>
+              <div class="player-tag"><span class="num">13</span><span class="pos">DC</span><span class="name">ABDOU DIALLO</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:25; --order-name:9; --order-pos:200225;">
+              <div class="player-ring"><img src="image/presnel-kimpembe.png" alt="Presnel Kimpembe" loading="lazy"></div>
+              <div class="player-tag"><span class="num">25</span><span class="pos">DC</span><span class="name">PRESNEL KIMPEMBE</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:3; --order-name:20; --order-pos:200303;">
+              <div class="player-ring"><img src="image/enzo-rossi.png" alt="Enzo Rossi" loading="lazy"></div>
+              <div class="player-tag"><span class="num">3</span><span class="pos">DG</span><span class="name">ENZO ROSSI</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:12; --order-name:10; --order-pos:200312;">
+              <div class="player-ring"><img src="image/bakari-kone.png" alt="Bakari Koné" loading="lazy"></div>
+              <div class="player-tag"><span class="num">12</span><span class="pos">DG</span><span class="name">BAKARI KONÉ</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">MILIEUX</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:6; --order-name:18; --order-pos:300106;">
+              <div class="player-ring"><img src="image/youssouf-ndiaye.png" alt="Youssouf N'Diaye" loading="lazy"></div>
+              <div class="player-tag"><span class="num">6</span><span class="pos">MDC</span><span class="name">YOUSSOUF N'DIAYE</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:14; --order-name:23; --order-pos:300114;">
+              <div class="player-ring"><img src="image/marco-varela.png" alt="Marco Varela" loading="lazy"></div>
+              <div class="player-tag"><span class="num">14</span><span class="pos">MDC</span><span class="name">MARCO VARELA</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:8; --order-name:7; --order-pos:300208;">
+              <div class="player-ring"><img src="image/thomas-dubois.png" alt="Thomas Dubois" loading="lazy"></div>
+              <div class="player-tag"><span class="num">8</span><span class="pos">MC</span><span class="name">THOMAS DUBOIS</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:18; --order-name:3; --order-pos:300218;">
+              <div class="player-ring"><img src="image/junior-bemba.png" alt="Junior Bemba" loading="lazy"></div>
+              <div class="player-tag"><span class="num">18</span><span class="pos">MC</span><span class="name">JUNIOR BEMBA</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:24; --order-name:15; --order-pos:300224;">
+              <div class="player-ring"><img src="image/yanis-meriah.png" alt="Yanis Meriah" loading="lazy"></div>
+              <div class="player-tag"><span class="num">24</span><span class="pos">MC</span><span class="name">YANIS MERIAH</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:10; --order-name:12; --order-pos:300310;">
+              <div class="player-ring"><img src="image/tresor-lualua.png" alt="Trésor Lualua" loading="lazy"></div>
+              <div class="player-tag"><span class="num">10</span><span class="pos">MOC</span><span class="name">TRÉSOR LUALUA</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:21; --order-name:24; --order-pos:300321;">
+              <div class="player-ring"><img src="image/bilal-ziani.png" alt="Bilal Ziani" loading="lazy"></div>
+              <div class="player-tag"><span class="num">21</span><span class="pos">MOC</span><span class="name">BILAL ZIANI</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">ATTAQUANTS</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:7; --order-name:13; --order-pos:400107;">
+              <div class="player-ring"><img src="image/chris-malonga.png" alt="Chris Malonga" loading="lazy"></div>
+              <div class="player-tag"><span class="num">7</span><span class="pos">AD</span><span class="name">CHRIS MALONGA</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:11; --order-name:4; --order-pos:400211;">
+              <div class="player-ring"><img src="image/sofiane-boufal.png" alt="Sofiane Boufal" loading="lazy"></div>
+              <div class="player-tag"><span class="num">11</span><span class="pos">AG</span><span class="name">SOFIANE BOUFAL</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:27; --order-name:19; --order-pos:400227;">
+              <div class="player-ring"><img src="image/nathan-nkumu.png" alt="Nathan Nkumu" loading="lazy"></div>
+              <div class="player-tag"><span class="num">27</span><span class="pos">AD/G</span><span class="name">NATHAN NKUMU</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:9; --order-name:2; --order-pos:400309;">
+              <div class="player-ring"><img src="image/kevin-bakambu.png" alt="Kevin Bakambu" loading="lazy"></div>
+              <div class="player-tag"><span class="num">9</span><span class="pos">BU</span><span class="name">KEVIN BAKAMBU</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:19; --order-name:22; --order-pos:400319;">
+              <div class="player-ring"><img src="image/boubacar-traore.png" alt="Boubacar Traoré" loading="lazy"></div>
+              <div class="player-tag"><span class="num">19</span><span class="pos">BU</span><span class="name">BOUBACAR TRAORÉ</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:29; --order-name:5; --order-pos:400329;">
+              <div class="player-ring"><img src="image/enzo-crivelli.png" alt="Enzo Crivelli" loading="lazy"></div>
+              <div class="player-tag"><span class="num">29</span><span class="pos">BU</span><span class="name">ENZO CRIVELLI</span></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- ====== VUE TRIÉE (une seule grille) ====== -->
+        <div class="roster-flat">
+          <div class="player-grid cols-4">
+            <!-- Reprend EXACTEMENT les mêmes cartes (copie) -->
+            <!-- Gardiens -->
+            <a class="player-card" href="#" style="--order-num:1; --order-name:16; --order-pos:100001;"><div class="player-ring"><img src="image/lucas-morel.png" alt="Lucas Morel" loading="lazy"></div><div class="player-tag"><span class="num">1</span><span class="pos">GB</span><span class="name">LUCAS MOREL</span></div></a>
+            <a class="player-card" href="#" style="--order-num:16; --order-name:8; --order-pos:100016;"><div class="player-ring"><img src="image/simon-kidiaba.png" alt="Simon Kidiaba" loading="lazy"></div><div class="player-tag"><span class="num">16</span><span class="pos">GB</span><span class="name">SIMON KIDIABA</span></div></a>
+            <a class="player-card" href="#" style="--order-num:30; --order-name:14; --order-pos:100030;"><div class="player-ring"><img src="image/theo-mavuba.png" alt="Théo Mavuba" loading="lazy"></div><div class="player-tag"><span class="num">30</span><span class="pos">GB</span><span class="name">THÉO MAVUBA</span></div></a>
+
+            <!-- Défense -->
+            <a class="player-card" href="#" style="--order-num:2; --order-name:17; --order-pos:200102;"><div class="player-ring"><img src="image/isaac-mputu.png" alt="Isaac Mputu" loading="lazy"></div><div class="player-tag"><span class="num">2</span><span class="pos">DD</span><span class="name">ISAAC MPUTU</span></div></a>
+            <a class="player-card" href="#" style="--order-num:22; --order-name:1; --order-pos:200122;"><div class="player-ring"><img src="image/jordan-amavi.png" alt="Jordan Amavi" loading="lazy"></div><div class="player-tag"><span class="num">22</span><span class="pos">DD</span><span class="name">JORDAN AMAVI</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:4; --order-name:21; --order-pos:200204;"><div class="player-ring"><img src="image/mamadou-sakho.png" alt="Mamadou Sakho" loading="lazy"></div><div class="player-tag"><span class="num">4</span><span class="pos">DC</span><span class="name">MAMADOU SAKHO</span></div></a>
+            <a class="player-card" href="#" style="--order-num:5; --order-name:11; --order-pos:200205;"><div class="player-ring"><img src="image/julien-lefevre.png" alt="Julien Lefevre" loading="lazy"></div><div class="player-tag"><span class="num">5</span><span class="pos">DC</span><span class="name">JULIEN LEFEVRE</span></div></a>
+            <a class="player-card" href="#" style="--order-num:13; --order-name:6; --order-pos:200213;"><div class="player-ring"><img src="image/abdou-diallo.png" alt="Abdou Diallo" loading="lazy"></div><div class="player-tag"><span class="num">13</span><span class="pos">DC</span><span class="name">ABDOU DIALLO</span></div></a>
+            <a class="player-card" href="#" style="--order-num:25; --order-name:9; --order-pos:200225;"><div class="player-ring"><img src="image/presnel-kimpembe.png" alt="Presnel Kimpembe" loading="lazy"></div><div class="player-tag"><span class="num">25</span><span class="pos">DC</span><span class="name">PRESNEL KIMPEMBE</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:3; --order-name:20; --order-pos:200303;"><div class="player-ring"><img src="image/enzo-rossi.png" alt="Enzo Rossi" loading="lazy"></div><div class="player-tag"><span class="num">3</span><span class="pos">DG</span><span class="name">ENZO ROSSI</span></div></a>
+            <a class="player-card" href="#" style="--order-num:12; --order-name:10; --order-pos:200312;"><div class="player-ring"><img src="image/bakari-kone.png" alt="Bakari Koné" loading="lazy"></div><div class="player-tag"><span class="num">12</span><span class="pos">DG</span><span class="name">BAKARI KONÉ</span></div></a>
+
+            <!-- Milieux -->
+            <a class="player-card" href="#" style="--order-num:6; --order-name:18; --order-pos:300106;"><div class="player-ring"><img src="image/youssouf-ndiaye.png" alt="Youssouf N'Diaye" loading="lazy"></div><div class="player-tag"><span class="num">6</span><span class="pos">MDC</span><span class="name">YOUSSOUF N'DIAYE</span></div></a>
+            <a class="player-card" href="#" style="--order-num:14; --order-name:23; --order-pos:300114;"><div class="player-ring"><img src="image/marco-varela.png" alt="Marco Varela" loading="lazy"></div><div class="player-tag"><span class="num">14</span><span class="pos">MDC</span><span class="name">MARCO VARELA</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:8; --order-name:7; --order-pos:300208;"><div class="player-ring"><img src="image/thomas-dubois.png" alt="Thomas Dubois" loading="lazy"></div><div class="player-tag"><span class="num">8</span><span class="pos">MC</span><span class="name">THOMAS DUBOIS</span></div></a>
+            <a class="player-card" href="#" style="--order-num:18; --order-name:3; --order-pos:300218;"><div class="player-ring"><img src="image/junior-bemba.png" alt="Junior Bemba" loading="lazy"></div><div class="player-tag"><span class="num">18</span><span class="pos">MC</span><span class="name">JUNIOR BEMBA</span></div></a>
+            <a class="player-card" href="#" style="--order-num:24; --order-name:15; --order-pos:300224;"><div class="player-ring"><img src="image/yanis-meriah.png" alt="Yanis Meriah" loading="lazy"></div><div class="player-tag"><span class="num">24</span><span class="pos">MC</span><span class="name">YANIS MERIAH</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:10; --order-name:12; --order-pos:300310;"><div class="player-ring"><img src="image/tresor-lualua.png" alt="Trésor Lualua" loading="lazy"></div><div class="player-tag"><span class="num">10</span><span class="pos">MOC</span><span class="name">TRÉSOR LUALUA</span></div></a>
+            <a class="player-card" href="#" style="--order-num:21; --order-name:24; --order-pos:300321;"><div class="player-ring"><img src="image/bilal-ziani.png" alt="Bilal Ziani" loading="lazy"></div><div class="player-tag"><span class="num">21</span><span class="pos">MOC</span><span class="name">BILAL ZIANI</span></div></a>
+
+            <!-- Attaquants -->
+            <a class="player-card" href="#" style="--order-num:7; --order-name:13; --order-pos:400107;"><div class="player-ring"><img src="image/chris-malonga.png" alt="Chris Malonga" loading="lazy"></div><div class="player-tag"><span class="num">7</span><span class="pos">AD</span><span class="name">CHRIS MALONGA</span></div></a>
+            <a class="player-card" href="#" style="--order-num:11; --order-name:4; --order-pos:400211;"><div class="player-ring"><img src="image/sofiane-boufal.png" alt="Sofiane Boufal" loading="lazy"></div><div class="player-tag"><span class="num">11</span><span class="pos">AG</span><span class="name">SOFIANE BOUFAL</span></div></a>
+            <a class="player-card" href="#" style="--order-num:27; --order-name:19; --order-pos:400227;"><div class="player-ring"><img src="image/nathan-nkumu.png" alt="Nathan Nkumu" loading="lazy"></div><div class="player-tag"><span class="num">27</span><span class="pos">AD/G</span><span class="name">NATHAN NKUMU</span></div></a>
+            <a class="player-card" href="#" style="--order-num:9; --order-name:2; --order-pos:400309;"><div class="player-ring"><img src="image/kevin-bakambu.png" alt="Kevin Bakambu" loading="lazy"></div><div class="player-tag"><span class="num">9</span><span class="pos">BU</span><span class="name">KEVIN BAKAMBU</span></div></a>
+            <a class="player-card" href="#" style="--order-num:19; --order-name:22; --order-pos:400319;"><div class="player-ring"><img src="image/boubacar-traore.png" alt="Boubacar Traoré" loading="lazy"></div><div class="player-tag"><span class="num">19</span><span class="pos">BU</span><span class="name">BOUBACAR TRAORÉ</span></div></a>
+            <a class="player-card" href="#" style="--order-num:29; --order-name:5; --order-pos:400329;"><div class="player-ring"><img src="image/enzo-crivelli.png" alt="Enzo Crivelli" loading="lazy"></div><div class="player-tag"><span class="num">29</span><span class="pos">BU</span><span class="name">ENZO CRIVELLI</span></div></a>
+          </div>
+        </div>
+
+      </div>
+    
+    <!-- SECTION EFFECTIF MASCULIN : cartes joueurs (lien + image + numéro/poste). <a> + <img> = notions du cours; tri via variables CSS (—order-*) + display:grid = hors cours (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- ===================== EFFECTIF FÉMININ ===================== -->
+    <section class="section section-panel section-women">
+      <div class="container">
+        <div class="roster-head">
+          <div>
+            <h2 class="roster-title">EFFECTIF FÉMININ</h2>
+            <p class="roster-sub">Senior D3 — Saison 2025/2026</p>
+          </div>
+        </div>
+
+        <!-- ====== VUE MAQUETTE (groupée) ====== -->
+        <div class="roster-grouped">
+          <h3 class="roster-group-title">GARDIENNES</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:1; --order-name:10; --order-pos:100001;">
+              <div class="player-ring"><img src="image/manon-lecomte.png" alt="Manon Lecomte" loading="lazy"></div>
+              <div class="player-tag"><span class="num">1</span><span class="pos">GB</span><span class="name">MANON LECOMTE</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:16; --order-name:13; --order-pos:100016;">
+              <div class="player-ring"><img src="image/divine-masuaku.png" alt="Divine Masuaku" loading="lazy"></div>
+              <div class="player-tag"><span class="num">16</span><span class="pos">GB</span><span class="name">DIVINE MASUAKU</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:30; --order-name:18; --order-pos:100030;">
+              <div class="player-ring"><img src="image/lea-petit.png" alt="Léa Petit" loading="lazy"></div>
+              <div class="player-tag"><span class="num">30</span><span class="pos">GB</span><span class="name">LÉA PETIT</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">DÉFENSEUSES</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:4; --order-name:3; --order-pos:200204;">
+              <div class="player-ring"><img src="image/aissa-cissokho.png" alt="Aïssa Cissokho" loading="lazy"></div>
+              <div class="player-tag"><span class="num">4</span><span class="pos">DC</span><span class="name">AÏSSA CISSOKHO</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:5; --order-name:15; --order-pos:200205;">
+              <div class="player-ring"><img src="image/clara-moreau.png" alt="Clara Moreau" loading="lazy"></div>
+              <div class="player-tag"><span class="num">5</span><span class="pos">DC</span><span class="name">CLARA MOREAU</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:13; --order-name:21; --order-pos:200213;">
+              <div class="player-ring"><img src="image/julie-tessier.png" alt="Julie Tessier" loading="lazy"></div>
+              <div class="player-tag"><span class="num">13</span><span class="pos">DC</span><span class="name">JULIE TESSIER</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:2; --order-name:8; --order-pos:200102;">
+              <div class="player-ring"><img src="image/grace-kazadi.png" alt="Grâce Kazadi" loading="lazy"></div>
+              <div class="player-tag"><span class="num">2</span><span class="pos">DD</span><span class="name">GRÂCE KAZADI</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:22; --order-name:4; --order-pos:200122;">
+              <div class="player-ring"><img src="image/emilie-da-costa.png" alt="Émilie Da Costa" loading="lazy"></div>
+              <div class="player-tag"><span class="num">22</span><span class="pos">DD</span><span class="name">ÉMILIE DA COSTA</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:3; --order-name:1; --order-pos:200303;">
+              <div class="player-ring"><img src="image/sarah-bekri.png" alt="Sarah Bekri" loading="lazy"></div>
+              <div class="player-tag"><span class="num">3</span><span class="pos">DG</span><span class="name">SARAH BEKRI</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:12; --order-name:11; --order-pos:200312;">
+              <div class="player-ring"><img src="image/ines-leroux.png" alt="Inès Leroux" loading="lazy"></div>
+              <div class="player-tag"><span class="num">12</span><span class="pos">DG</span><span class="name">INÈS LEROUX</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">MILIEUX</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:6; --order-name:22; --order-pos:300106;">
+              <div class="player-ring"><img src="image/sophie-traore.png" alt="Sophie Traoré" loading="lazy"></div>
+              <div class="player-tag"><span class="num">6</span><span class="pos">MDC</span><span class="name">SOPHIE TRAORÉ</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:14; --order-name:7; --order-pos:300114;">
+              <div class="player-ring"><img src="image/camille-henry.png" alt="Camille Henry" loading="lazy"></div>
+              <div class="player-tag"><span class="num">14</span><span class="pos">MDC</span><span class="name">CAMILLE HENRY</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:8; --order-name:14; --order-pos:300208;">
+              <div class="player-ring"><img src="image/prisca-matondo.png" alt="Prisca Matondo" loading="lazy"></div>
+              <div class="player-tag"><span class="num">8</span><span class="pos">MC</span><span class="name">PRISCA MATONDO</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:18; --order-name:16; --order-pos:300218;">
+              <div class="player-ring"><img src="image/jade-nguyen.png" alt="Jade Nguyen" loading="lazy"></div>
+              <div class="player-tag"><span class="num">18</span><span class="pos">MC</span><span class="name">JADE NGUYEN</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:21; --order-name:6; --order-pos:300321;">
+              <div class="player-ring"><img src="image/solene-gauthier.png" alt="Solène Gauthier" loading="lazy"></div>
+              <div class="player-tag"><span class="num">21</span><span class="pos">MOC</span><span class="name">SOLÈNE GAUTHIER</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:10; --order-name:2; --order-pos:300310;">
+              <div class="player-ring"><img src="image/lina-ben-arfa.png" alt="Lina Ben Arfa" loading="lazy"></div>
+              <div class="player-tag"><span class="num">10</span><span class="pos">MOC</span><span class="name">LINA BEN ARFA</span></div>
+            </a>
+          </div>
+
+          <h3 class="roster-group-title">ATTAQUANTES</h3>
+          <div class="player-grid cols-3">
+            <a class="player-card" href="#" style="--order-num:7; --order-name:5; --order-pos:400107;">
+              <div class="player-ring"><img src="image/marie-drucker.png" alt="Marie Drucker" loading="lazy"></div>
+              <div class="player-tag"><span class="num">7</span><span class="pos">AD</span><span class="name">MARIE DRUCKER</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:17; --order-name:17; --order-pos:400217;">
+              <div class="player-ring"><img src="image/ashley-nguemo.png" alt="Ashley Nguemo" loading="lazy"></div>
+              <div class="player-tag"><span class="num">17</span><span class="pos">AG</span><span class="name">ASHLEY NGUEMO</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:11; --order-name:12; --order-pos:400211;">
+              <div class="player-ring"><img src="image/chloe-martin.png" alt="Chloé Martin" loading="lazy"></div>
+              <div class="player-tag"><span class="num">11</span><span class="pos">AG</span><span class="name">CHLOÉ MARTIN</span></div>
+            </a>
+
+            <a class="player-card" href="#" style="--order-num:9; --order-name:9; --order-pos:400309;">
+              <div class="player-ring"><img src="image/ruth-kipoyi.png" alt="Ruth Kipoyi" loading="lazy"></div>
+              <div class="player-tag"><span class="num">9</span><span class="pos">BU</span><span class="name">RUTH KIPOYI</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:19; --order-name:20; --order-pos:400319;">
+              <div class="player-ring"><img src="image/laura-sarr.png" alt="Laura Sarr" loading="lazy"></div>
+              <div class="player-tag"><span class="num">19</span><span class="pos">BU</span><span class="name">LAURA SARR</span></div>
+            </a>
+            <a class="player-card" href="#" style="--order-num:20; --order-name:19; --order-pos:400320;">
+              <div class="player-ring"><img src="image/emma-rossi.png" alt="Emma Rossi" loading="lazy"></div>
+              <div class="player-tag"><span class="num">20</span><span class="pos">BU</span><span class="name">EMMA ROSSI</span></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- ====== VUE TRIÉE (une seule grille) ====== -->
+        <div class="roster-flat">
+          <div class="player-grid cols-4">
+            <!-- Copie des cartes (tri global) -->
+            <a class="player-card" href="#" style="--order-num:1; --order-name:10; --order-pos:100001;"><div class="player-ring"><img src="image/manon-lecomte.png" alt="Manon Lecomte" loading="lazy"></div><div class="player-tag"><span class="num">1</span><span class="pos">GB</span><span class="name">MANON LECOMTE</span></div></a>
+            <a class="player-card" href="#" style="--order-num:16; --order-name:13; --order-pos:100016;"><div class="player-ring"><img src="image/divine-masuaku.png" alt="Divine Masuaku" loading="lazy"></div><div class="player-tag"><span class="num">16</span><span class="pos">GB</span><span class="name">DIVINE MASUAKU</span></div></a>
+            <a class="player-card" href="#" style="--order-num:30; --order-name:18; --order-pos:100030;"><div class="player-ring"><img src="image/lea-petit.png" alt="Léa Petit" loading="lazy"></div><div class="player-tag"><span class="num">30</span><span class="pos">GB</span><span class="name">LÉA PETIT</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:4; --order-name:3; --order-pos:200204;"><div class="player-ring"><img src="image/aissa-cissokho.png" alt="Aïssa Cissokho" loading="lazy"></div><div class="player-tag"><span class="num">4</span><span class="pos">DC</span><span class="name">AÏSSA CISSOKHO</span></div></a>
+            <a class="player-card" href="#" style="--order-num:5; --order-name:15; --order-pos:200205;"><div class="player-ring"><img src="image/clara-moreau.png" alt="Clara Moreau" loading="lazy"></div><div class="player-tag"><span class="num">5</span><span class="pos">DC</span><span class="name">CLARA MOREAU</span></div></a>
+            <a class="player-card" href="#" style="--order-num:13; --order-name:21; --order-pos:200213;"><div class="player-ring"><img src="image/julie-tessier.png" alt="Julie Tessier" loading="lazy"></div><div class="player-tag"><span class="num">13</span><span class="pos">DC</span><span class="name">JULIE TESSIER</span></div></a>
+            <a class="player-card" href="#" style="--order-num:2; --order-name:8; --order-pos:200102;"><div class="player-ring"><img src="image/grace-kazadi.png" alt="Grâce Kazadi" loading="lazy"></div><div class="player-tag"><span class="num">2</span><span class="pos">DD</span><span class="name">GRÂCE KAZADI</span></div></a>
+            <a class="player-card" href="#" style="--order-num:22; --order-name:4; --order-pos:200122;"><div class="player-ring"><img src="image/emilie-da-costa.png" alt="Émilie Da Costa" loading="lazy"></div><div class="player-tag"><span class="num">22</span><span class="pos">DD</span><span class="name">ÉMILIE DA COSTA</span></div></a>
+            <a class="player-card" href="#" style="--order-num:3; --order-name:1; --order-pos:200303;"><div class="player-ring"><img src="image/sarah-bekri.png" alt="Sarah Bekri" loading="lazy"></div><div class="player-tag"><span class="num">3</span><span class="pos">DG</span><span class="name">SARAH BEKRI</span></div></a>
+            <a class="player-card" href="#" style="--order-num:12; --order-name:11; --order-pos:200312;"><div class="player-ring"><img src="image/ines-leroux.png" alt="Inès Leroux" loading="lazy"></div><div class="player-tag"><span class="num">12</span><span class="pos">DG</span><span class="name">INÈS LEROUX</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:6; --order-name:22; --order-pos:300106;"><div class="player-ring"><img src="image/sophie-traore.png" alt="Sophie Traoré" loading="lazy"></div><div class="player-tag"><span class="num">6</span><span class="pos">MDC</span><span class="name">SOPHIE TRAORÉ</span></div></a>
+            <a class="player-card" href="#" style="--order-num:14; --order-name:7; --order-pos:300114;"><div class="player-ring"><img src="image/camille-henry.png" alt="Camille Henry" loading="lazy"></div><div class="player-tag"><span class="num">14</span><span class="pos">MDC</span><span class="name">CAMILLE HENRY</span></div></a>
+            <a class="player-card" href="#" style="--order-num:8; --order-name:14; --order-pos:300208;"><div class="player-ring"><img src="image/prisca-matondo.png" alt="Prisca Matondo" loading="lazy"></div><div class="player-tag"><span class="num">8</span><span class="pos">MC</span><span class="name">PRISCA MATONDO</span></div></a>
+            <a class="player-card" href="#" style="--order-num:18; --order-name:16; --order-pos:300218;"><div class="player-ring"><img src="image/jade-nguyen.png" alt="Jade Nguyen" loading="lazy"></div><div class="player-tag"><span class="num">18</span><span class="pos">MC</span><span class="name">JADE NGUYEN</span></div></a>
+            <a class="player-card" href="#" style="--order-num:21; --order-name:6; --order-pos:300321;"><div class="player-ring"><img src="image/solene-gauthier.png" alt="Solène Gauthier" loading="lazy"></div><div class="player-tag"><span class="num">21</span><span class="pos">MOC</span><span class="name">SOLÈNE GAUTHIER</span></div></a>
+            <a class="player-card" href="#" style="--order-num:10; --order-name:2; --order-pos:300310;"><div class="player-ring"><img src="image/lina-ben-arfa.png" alt="Lina Ben Arfa" loading="lazy"></div><div class="player-tag"><span class="num">10</span><span class="pos">MOC</span><span class="name">LINA BEN ARFA</span></div></a>
+
+            <a class="player-card" href="#" style="--order-num:7; --order-name:5; --order-pos:400107;"><div class="player-ring"><img src="image/marie-drucker.png" alt="Marie Drucker" loading="lazy"></div><div class="player-tag"><span class="num">7</span><span class="pos">AD</span><span class="name">MARIE DRUCKER</span></div></a>
+            <a class="player-card" href="#" style="--order-num:17; --order-name:17; --order-pos:400217;"><div class="player-ring"><img src="image/ashley-nguemo.png" alt="Ashley Nguemo" loading="lazy"></div><div class="player-tag"><span class="num">17</span><span class="pos">AG</span><span class="name">ASHLEY NGUEMO</span></div></a>
+            <a class="player-card" href="#" style="--order-num:11; --order-name:12; --order-pos:400211;"><div class="player-ring"><img src="image/chloe-martin.png" alt="Chloé Martin" loading="lazy"></div><div class="player-tag"><span class="num">11</span><span class="pos">AG</span><span class="name">CHLOÉ MARTIN</span></div></a>
+            <a class="player-card" href="#" style="--order-num:9; --order-name:9; --order-pos:400309;"><div class="player-ring"><img src="image/ruth-kipoyi.png" alt="Ruth Kipoyi" loading="lazy"></div><div class="player-tag"><span class="num">9</span><span class="pos">BU</span><span class="name">RUTH KIPOYI</span></div></a>
+            <a class="player-card" href="#" style="--order-num:19; --order-name:20; --order-pos:400319;"><div class="player-ring"><img src="image/laura-sarr.png" alt="Laura Sarr" loading="lazy"></div><div class="player-tag"><span class="num">19</span><span class="pos">BU</span><span class="name">LAURA SARR</span></div></a>
+            <a class="player-card" href="#" style="--order-num:20; --order-name:19; --order-pos:400320;"><div class="player-ring"><img src="image/emma-rossi.png" alt="Emma Rossi" loading="lazy"></div><div class="player-tag"><span class="num">20</span><span class="pos">BU</span><span class="name">EMMA ROSSI</span></div></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    
+    <!-- SECTION PARTENAIRES : affiche une rangée de logos partenaires. HTML : images + mise en page via CSS (images = notion du cours; mise en page flex/grid = hors cours, aide IA Claude/YouTube). -->
+</section>
+
+
+  </main>
+</body>
+</html>

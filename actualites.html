@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Actualités</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<!--
+FIN DU <head> (NOTION DU COURS)
+- charset / viewport / title / link CSS : bases vues en HTML.
+- Le CSS est central ici (mise en page en cartes d'articles).
+-->
+
+<body class="bg-texture">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html" aria-current="page">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+<!--
+FIN DU HEADER (MÉLANGE COURS + HORS COURS)
+- Notions du cours : liens, logo, navigation.
+- Hors cours : menu burger via checkbox (#nav-toggle) + CSS + aria-label (accessibilité).
+  ➜ Aide : IA (Claude) ou tutoriel YouTube "menu burger CSS checkbox".
+-->
+
+  <main class="news-page">
+    <div class="container">
+      <h1 class="news-h1">ACTUALITÉS</h1>
+
+      <div class="news-stack">
+
+        <!-- ================== ARTICLE 1 (Split) ================== -->
+        <article class="news-card news-split">
+          <div class="news-media">
+            <img src="image/img_celebration_joueur.png" alt="Joueur à genoux célébrant devant une tribune avec fumigènes" loading="lazy">
+          </div>
+
+          <div class="news-body">
+            <p class="news-kicker">Catégorie : Équipe Première / National 1</p>
+            <p class="news-date">17 Février 2026</p>
+            <h2 class="news-title">Journée 22 : Au bout du suspense, Crivelli délivre la Rumba ! (2-1)</h2>
+
+            <p class="news-lead">
+              Malmenés par une équipe de Nancy accrocheuse, les Léopards ont fait preuve d'un mental d'acier pour arracher la victoire à la 89ème minute.
+              Le FC Zaïrois reste au contact du Red Star !
+            </p>
+
+            <p class="news-text">
+              Ce fut dur, mais la victoire n'en est que plus belle. Devant 4 200 spectateurs en fusion au Stade de la Rumba, les hommes d'Alain Mbemba ont souffert vendredi soir.
+              Si Kevin Bakambu a ouvert le score juste avant la pause (44e) sur un service millimétré de Lualua, Nancy est revenu logiquement au score à l'heure de jeu.
+            </p>
+            <p class="news-text">
+              Alors qu'on se dirigeait vers un match nul frustrant, le coaching a payé. Entré en jeu dix minutes plus tôt, Enzo Crivelli a surgi sur un cafouillage dans la surface
+              pour propulser le ballon au fond des filets (89e). Une victoire au courage qui permet au club de sécuriser sa 2ème place et de maintenir la pression sur le leader.
+              Prochain rendez-vous : Déplacement piège à Cholet.
+            </p>
+
+            <div class="news-actions" aria-label="Interactions article">
+              <button class="news-ic" type="button" aria-label="Aimer">
+                <span class="ic-heart" aria-hidden="true"></span>
+              </button>
+              <button class="news-ic" type="button" aria-label="Enregistrer">
+                <span class="ic-bookmark" aria-hidden="true"></span>
+              </button>
+              <button class="news-ic" type="button" aria-label="Partager">
+                <span class="ic-share" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+<!--
+FIN ARTICLE 1 (COURS + BONUS)
+- Structure d'un article : image + titre + paragraphes.
+- Bonus (hors cours) : loading="lazy" sur <img> = charge l'image plus tard pour accélérer la page.
+- Boutons "Aimer/Enregistrer/Partager" : sans JavaScript ils ne font rien (c'est juste l'interface).
+-->
+<!-- ================== ARTICLE 2 (Split) ================== -->
+        <article class="news-card news-split">
+          <div class="news-media">
+            <img src="image/img_interview_joueur.png" alt="Joueur devant un mur de sponsors avec microphones" loading="lazy">
+          </div>
+
+          <div class="news-body">
+            <p class="news-kicker">INTERVIEW</p>
+            <p class="news-date">19 Février 2026</p>
+            <h2 class="news-title">Trésor Lualua : “Le titre ? On y pense tous les matins”</h2>
+
+            <p class="news-lead">
+              Meilleur passeur du championnat (10 assistances), le meneur de jeu du FCZ revient sur sa forme étincelante et la course à la Ligue 2.
+            </p>
+
+            <p class="news-text">
+              Extrait : Site Officiel : Trésor, l'équipe tourne à plein régime avec 4 victoires sur les 5 derniers matchs. Quel est le secret ?
+              T.L. : “Il n'y a pas de secret, c'est le travail. Le coach Mbemba insiste beaucoup sur la solidarité. On sait qu'on n'est pas le plus gros budget, mais on est une famille.
+              Quand je vois les courses que font Thomas (Dubois) ou Youssouf (N'Diaye) pour récupérer les ballons, ça me donne envie de leur donner des caviars.”
+            </p>
+
+            <p class="news-text">
+              S.O. : Le match contre le Red Star dans un mois (J28), tout le monde en parle...
+              T.L. : (Sourire) “Les supporters m'en parlent quand je vais faire mes courses ! C'est normal. C'est la finale du championnat. Mais attention, si on perd des points à Cholet ou contre Niort avant,
+              ce match ne servira à rien. On doit rester focus match après match. Mais oui, la Ligue 2, on y pense tous les matins en arrivant à l'entraînement.”
+            </p>
+
+            <div class="news-actions" aria-label="Interactions article">
+              <button class="news-ic" type="button" aria-label="Aimer"><span class="ic-heart" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Enregistrer"><span class="ic-bookmark" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Partager"><span class="ic-share" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </article>
+
+<!--
+FIN ARTICLE 2 (COURS + BONUS)
+- Même structure que l'article 1.
+- Bonus : aria-label sur les boutons (accessibilité).
+- Sans JS, ces boutons restent décoratifs.
+-->
+<!-- ================== ARTICLE 3 (Header) ================== -->
+        <article class="news-card news-header">
+          <header class="news-header-top">
+            <h2 class="news-title">ACADÉMIE (CENTRE LUKUMBA)</h2>
+            <p class="news-meta">
+              Catégorie : Formation / U19 Nationaux · <span class="news-date-inline">16 Février 2026</span>
+            </p>
+            <h3 class="news-subtitle">Gambardella : Ce sera l'Olympique Lyonnais en 8ème !</h3>
+          </header>
+
+          <div class="news-header-media">
+            <img src="image/img_academie_match.png" alt="Célébration collective de jeunes joueurs sur le terrain" loading="lazy">
+          </div>
+
+          <div class="news-body">
+            <p class="news-lead">
+              Après l'exploit contre Lens, nos jeunes auront fort à faire face à l'une des meilleures académies d'Europe.
+            </p>
+            <p class="news-text">
+              Le tirage au sort a rendu son verdict ce midi. Nos U19, héroïques au tour précédent, recevront l'Olympique Lyonnais le dimanche 25 février au Stade Annexe.
+              Une affiche de rêve pour la génération dorée du FC Zaïrois, emmenée par le jeune gardien Théo Mavuba et l'attaquant Nathan Nkumu, qui frappent déjà à la porte des pros.
+              Venez nombreux les encourager, l'entrée sera gratuite !
+            </p>
+
+            <div class="news-actions news-actions-right" aria-label="Interactions article">
+              <button class="news-ic" type="button" aria-label="Aimer"><span class="ic-heart" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Enregistrer"><span class="ic-bookmark" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Partager"><span class="ic-share" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </article>
+
+<!--
+FIN ARTICLE 3 (COURS)
+- Variante "header" : on met un en-tête d'article (<header>) puis une image.
+- Les classes servent à changer la mise en page via CSS.
+-->
+<!-- ================== ARTICLE 4 (Médical) ================== -->
+       <article class="news-card news-medical news-medical-split">
+  <div class="medical-left">
+    <img src="image/img_medical_terrain.png" alt="Joueur accompagné par le staff médical sur le terrain" loading="lazy">
+
+    <div class="news-actions medical-actions" aria-label="Interactions article">
+      <button class="news-ic" type="button" aria-label="Aimer"><span class="ic-heart" aria-hidden="true"></span></button>
+      <button class="news-ic" type="button" aria-label="Enregistrer"><span class="ic-bookmark" aria-hidden="true"></span></button>
+      <button class="news-ic" type="button" aria-label="Partager"><span class="ic-share" aria-hidden="true"></span></button>
+    </div>
+  </div>
+
+  <div class="medical-right">
+    <div class="medical-head">
+      <h2 class="news-title">LE POINT MÉDICAL</h2>
+      <p class="news-meta">
+        Catégorie : Effectif<br>
+        Date : 20 Février 2026<br>
+        Titre : Point médical avant le déplacement à Cholet
+      </p>
+    </div>
+
+    <div class="medical-content">
+      <p class="news-text">Le staff médical a communiqué les informations suivantes :</p>
+
+      <ul class="news-list">
+        <li><strong>Isaac Mputu (Latéral Droit)</strong> : Remis de sa gêne aux ischios, il a repris l'entraînement collectif ce matin et postule pour le groupe vendredi.</li>
+        <li><strong>Abdou Diallo (Défenseur Central)</strong> : Victime d'un choc à la tête contre Nancy, il est laissé au repos par précaution (protocole commotion) et sera forfait pour Cholet.</li>
+        <li><strong>Sofiane Boufal (Attaquant)</strong> : Malade (grippe), il est incertain. Une décision sera prise demain.</li>
+      </ul>
+
+      <div class="medical-mini">
+        <img src="image/img_medical_soins.png" alt="Séance de soins en intérieur" loading="lazy">
+      </div>
+    </div>
+  </div>
+</article>
+
+<!--
+FIN ARTICLE 4 (HORS COURS — AIDE IA (Claude) / VIDÉO YOUTUBE)
+- Mise en page "split" spécifique (2 colonnes) gérée par CSS (souvent Flexbox/Grid).
+- Liste <ul><li> : notion du cours.
+- Boutons d'action : décoratifs sans JS.
+-->
+<!-- ================== ARTICLE 5 (Long) ================== -->
+        <article class="news-card news-long">
+          <header class="news-header-top">
+            <h2 class="news-title">FC Zaïrois Féminin : Les “Léopardes” rugissent d’ambition en D1 !</h2>
+            <p class="news-meta">Article publié le 25 Novembre 2025 · Rédaction du FC Zaïrois</p>
+          </header>
+
+          <div class="news-body">
+            <p class="news-text">
+              Portée par un mélange détonant d'expérience et de jeunesse locale, l'équipe senior féminine du FCZ s'affirme comme un pilier essentiel du projet du club.
+              Plongée au cœur d'un groupe qui ne vise rien d'autre que l'excellence.
+            </p>
+
+            <p class="news-text">
+              L'effectif complet des Seniors Féminines du FC Zaïrois pour la saison 2025/2026 au Stade de la Rumba.
+              Au FC Zaïrois, la passion ne se conjugue pas qu'au masculin. Si l'équipe fanion masculine attire la lumière en National 1,
+              une autre révolution se joue, tout aussi intensément, sur les pelouses de la Division 3 Nationale.
+              Les “Léopardes”, comme on les surnomme affectueusement à Saint-Denis, réalisent une saison remarquable,
+              portant haut les couleurs Noir et Bleu et la devise du club : “Paix, Justice, Victoire”.
+            </p>
+
+            <h3 class="news-subsection">Un projet structuré pour viser plus haut</h3>
+            <p class="news-text">
+              Loin d'être une simple section annexe, l'équipe féminine est au cœur de la stratégie de développement voulue par le président Jean-Paul Bakala.
+              L'objectif est clair : pérenniser le club au niveau national et viser, à moyen terme, l'antichambre de l'élite (D2).
+              Pour y parvenir, le club a mis les moyens, offrant des infrastructures de qualité et un staff technique étoffé,
+              permettant à ces athlètes de s'entraîner dans des conditions semi-professionnelles.
+            </p>
+
+            <h3 class="news-subsection">Une alchimie parfaite entre cadres et pépites</h3>
+            <p class="news-text">
+              La force de ce groupe réside dans son équilibre. Le vestiaire est guidé par des taulières au caractère bien trempé.
+              En défense centrale, la capitaine Aïssa Cissokho est la “patronne” incontestée. Au milieu, Sophie Traoré ratisse un nombre incalculable de ballons,
+              tandis que Lina Ben Arfa éclaire le jeu par sa technique. Devant, Ruth Kipoyi affole les compteurs.
+              Et le FC Zaïrois reste fidèle à son ADN : la formation, avec des jeunes talents locaux.
+            </p>
+
+            <h3 class="news-subsection">Plus qu'une équipe, une fierté locale</h3>
+            <p class="news-text">
+              Ces joueuses sont le reflet de Saint-Denis : talentueuses, diverses, et combatives. Elles pratiquent un football offensif et généreux
+              qui commence à fidéliser un public de plus en plus nombreux au Stade de la Rumba.
+              Les “Léopardes” ne sont pas là pour faire de la figuration. Elles sont là pour marquer l'histoire du FC Zaïrois et inspirer la prochaine génération.
+            </p>
+
+            <div class="news-long-media">
+              <img src="image/img_equipe_feminine_enfants.png" alt="Équipe féminine posant avec des enfants sur le terrain" loading="lazy">
+            </div>
+
+            <div class="news-actions" aria-label="Interactions article">
+              <button class="news-ic" type="button" aria-label="Aimer"><span class="ic-heart" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Enregistrer"><span class="ic-bookmark" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Partager"><span class="ic-share" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </article>
+
+<!--
+FIN ARTICLE 5 (COURS + CSS AVANCÉ)
+- Article long avec sous-titres (<h3>) et image.
+- La mise en page (espacements, largeur, typographie) dépend du CSS.
+  Si ton cours CSS est léger : cette partie est souvent faite avec aide (IA Claude / tuto YouTube).
+-->
+<!-- ================== ARTICLE 6 (Long) ================== -->
+        <article class="news-card news-long">
+          <header class="news-header-top">
+            <h2 class="news-title">Alain Mbamba : Le chef d’orchestre du “Rêve Dionysien”</h2>
+            <p class="news-meta">Article publié le 05 Mars 2026 · Rédaction Sportive du FC Zaïrois</p>
+          </header>
+
+          <div class="news-body">
+            <p class="news-text">
+              Arrivé avec une mission claire, l'entraîneur principal du FC Zaïrois est en train de réussir son pari.
+              Par sa rigueur tactique, son leadership naturel et sa capacité à fédérer un groupe hétéroclite,
+              Alain Mbemba est le véritable artisan de la saison historique du FCZ en National 1.
+            </p>
+
+            <h3 class="news-subsection">La culture de la gagne et la “Grinta”</h3>
+            <p class="news-text">
+              Sous ses ordres, le FC Zaïrois est devenu une équipe qui ne renonce jamais, capable de faire le dos rond quand il le faut
+              et de piquer au moment décisif. La victoire au forceps contre Nancy (2-1) arrachée dans les ultimes secondes est la signature du “style Mbemba”.
+            </p>
+
+            <h3 class="news-subsection">Un maître dans la gestion des hommes</h3>
+            <p class="news-text">
+              Diriger un vestiaire où se côtoient des internationaux chevronnés et des jeunes talents issus de la formation locale n'est pas une mince affaire.
+              Mbemba a su trouver l'équilibre parfait : une autorité respectée par les cadres et un rôle de mentor pour la nouvelle génération.
+              Le message est clair : le collectif prime sur les individualités.
+            </p>
+
+            <h3 class="news-subsection">L'incarnation des valeurs du FCZ</h3>
+            <p class="news-text">
+              Travailleur acharné, Alain Mbemba incarne les valeurs du club : le travail, l'humilité, et la volonté farouche de prouver sa valeur.
+              Avec Mbemba à la barre, le FC Zaïrois peut voir grand.
+            </p>
+
+            <div class="news-long-media">
+              <img src="image/img_causerie_vestiaire.PNG" alt="Entraîneur debout s'adressant aux joueurs assis dans le vestiaire" loading="lazy">
+            </div>
+
+            <div class="news-actions" aria-label="Interactions article">
+              <button class="news-ic" type="button" aria-label="Aimer"><span class="ic-heart" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Enregistrer"><span class="ic-bookmark" aria-hidden="true"></span></button>
+              <button class="news-ic" type="button" aria-label="Partager"><span class="ic-share" aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </article>
+
+<!--
+FIN ARTICLE 6 (COURS + CSS AVANCÉ)
+- Même logique que l'article 5.
+- Attention : sans JS, pas de "like" réel ; c'est un bouton visuel.
+-->
+<!-- ================== BANNIÈRE PROMO ================== -->
+        <section class="news-banner" aria-label="Promotion billetterie">
+          <div class="banner-media">
+            <img src="image/banner_choc_red_star.png" alt="Alerte billetterie : choc contre le Red Star" loading="lazy">
+          </div>
+          <div class="banner-body">
+            <h2 class="banner-title">ALERTE BILLETTERIE : LE CHOC CONTRE LE RED STAR DÉJÀ PRESQUE COMPLET !</h2>
+            <a class="banner-cta" href="billetterie.html">RÉSERVEZ VOS DERNIÈRES PLACES SUR LA BILLETTERIE EN LIGNE</a>
+          </div>
+        </section>
+
+<!--
+FIN DE LA BANNIÈRE PROMO (NOTION DU COURS)
+- <section> regroupe un bloc thématique.
+- <a class="banner-cta" ...> : lien mis en forme comme un bouton via CSS.
+-->
+
+
+      </div>
+    </div>
+
+  <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    </section>
+
+<!--
+FIN DU PANNEAU PARTENAIRES (NOTION DU COURS)
+- Bloc réutilisé sur plusieurs pages : cohérence visuelle.
+- Images avec alt.
+-->
+
+
+
+  </main>
+</body>
+</html>

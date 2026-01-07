@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Panier — FC Zaïrois</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+
+  <!-- HEADER (garde ton header existant si tu l'as déjà) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img class="brand-logo" src="image/logo_club.png" alt="Logo FC Zaïrois">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="billetterie.html">Billetterie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="icon-btn" href="compte.html" aria-label="Compte">
+        <span class="pi-user" aria-hidden="true"></span>
+      </a>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main class="pi">
+
+    <div class="container pi-top">
+      <h1 class="pi-h1">Votre Panier — FC Zaïrois : Prêt pour le Stade de la Rumba ?</h1>
+      <p class="pi-sub">Vérifiez vos articles et vos billets avant de procéder au paiement.</p>
+    </div>
+
+    <div class="container">
+
+      <!-- Onglets (CSS only) -->
+      <div class="pi-tabs" role="tablist" aria-label="Filtrer le panier">
+        <input class="pi-tab-radio" type="radio" name="piTab" id="piTabAll" checked>
+        <label class="pi-tab" for="piTabAll" role="tab">Tous</label>
+
+        <input class="pi-tab-radio" type="radio" name="piTab" id="piTabShop">
+        <label class="pi-tab" for="piTabShop" role="tab">Boutique</label>
+
+        <input class="pi-tab-radio" type="radio" name="piTab" id="piTabTickets">
+        <label class="pi-tab" for="piTabTickets" role="tab">Billetterie</label>
+
+        
+      
+    <!-- ONGLETS (CSS only) : radios + labels pour filtrer l’affichage (Tous / Boutique / Billetterie). Hors cours (aide IA Claude/YouTube). -->
+</div>
+
+      <section class="pi-grid" aria-label="Panier">
+
+        <!-- COLONNE GAUCHE -->
+        <div class="pi-left">
+
+          <!-- BOUTIQUE (état vide) -->
+          <section class="pi-card pi-empty pi-block-shop">
+            <h2 class="pi-card-title">Votre panier est vide</h2>
+            <p class="pi-muted">Ajoutez un produit depuis la Boutique ou une place depuis la Billetterie.</p>
+
+            <div class="pi-cta-row">
+              <a class="pi-btn" href="boutique.html">Aller à la Boutique</a>
+              <a class="pi-btn pi-btn-ghost" href="billetterie.html">Aller à la Billetterie</a>
+            </div>
+          </section>
+
+          <!-- SUGGESTIONS (avec images) -->
+          <section class="pi-card pi-suggest">
+            <h2 class="pi-h2">Suggestions</h2>
+            <p class="pi-muted2">Quelques idées avant de quitter la page.</p>
+
+            <div class="pi-sg-grid">
+
+              <article class="pi-sg">
+                <div class="pi-sg-img">
+                  <img src="image/fcz-2025-maillot-domicile-packshot-face.png" alt="Maillot Domicile 25/26">
+                </div>
+                <div class="pi-sg-body">
+                  <h3 class="pi-h3">Maillot Domicile 25/26</h3>
+                  <p>À retrouver dans la Boutique Officielle</p>
+                  <a class="pi-mini" href="boutique.html">Voir</a>
+                </div>
+              </article>
+
+              <article class="pi-sg">
+                <div class="pi-sg-img">
+                  <img src="image/fcz-veste-training-onyx-noir-porte-stade.PNG" alt="Ensemble Training Onyx — Noir">
+                </div>
+                <div class="pi-sg-body">
+                  <h3 class="pi-h3">Ensemble Training Onyx — Noir</h3>
+                  <p>À retrouver dans la Boutique Officielle</p>
+                  <a class="pi-mini" href="boutique.html">Voir</a>
+                </div>
+              </article>
+
+              <article class="pi-sg pi-sg-wide">
+                <div class="pi-sg-img">
+                  <img src="image/ticket-fcz-redstar.png" alt="Billet FCZ vs Red Star">
+                  <span class="pi-badge">Billet</span>
+                </div>
+                <div class="pi-sg-body">
+                  <h3 class="pi-h3">Billet : FCZ vs Red Star ⭐⭐</h3>
+                  <p>Disponible sur la Billetterie (match à domicile)</p>
+                  <a class="pi-mini" href="billetterie.html">Réserver</a>
+                </div>
+              </article>
+
+            </div>
+          </section>
+
+          <!-- Réassurance (ligne) -->
+          <div class="pi-reassure-row" aria-label="Réassurance">
+            <div class="pi-pill"><span class="pi-lock" aria-hidden="true"></span> Paiement sécurisé</div>
+            <div class="pi-pill">🚚 Livraison 48/72h (Boutique)</div>
+            <div class="pi-pill">↩ Retours 30 jours (hors billets)</div>
+          </div>
+
+          <!-- CROSS-SELL -->
+          <section class="pi-card pi-upsell">
+            <h2 class="pi-h2">Complétez votre commande</h2>
+            <p class="pi-muted2">Ne venez pas les mains vides au Stade de la Rumba ! Complétez votre armure de Léopard.</p>
+
+            <div class="pi-up-grid">
+              <article class="pi-up">
+                <h3 class="pi-h3">Écharpe officielle “Paix, Justice, Victoire”</h3>
+                <p>+20€ • Idéal avec un maillot</p>
+                <a class="pi-mini" href="boutique.html">Ajouter</a>
+              </article>
+
+              <article class="pi-up">
+                <p>Récupération en boutique le jour du match</p>
+                <a class="pi-mini" href="boutique.html">Voir</a>
+              </article>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- COLONNE DROITE -->
+        <aside class="pi-right" aria-label="Colonne récap">
+
+          <!-- BILLETS (exemple affiché) -->
+          <section class="pi-card pi-tickets pi-block-tickets">
+            <h2 class="pi-h2">Vos billets pour les prochains matchs</h2>
+            <p class="pi-muted2">Réservations Stade de la Rumba — Accès Supporters</p>
+
+            <article class="pi-ticket">
+              <div class="pi-ticket-img">
+                <img src="image/ticket-fcz-redstar.png" alt="Billet FCZ vs Red Star">
+                <span class="pi-badge">Billet</span>
+              </div>
+
+              <div class="pi-ticket-body">
+                <div class="pi-ticket-top">
+                  <h3 class="pi-h3">FCZ vs Red Star ⭐⭐</h3>
+                  <div class="pi-price">85€</div>
+                </div>
+
+                <p class="pi-ticket-meta">National 1 • J28 • Ven 29 Mar, 19h30</p>
+                <p class="pi-ticket-meta">Zone : Tribune Latérale Ouest (Cat. 1) • Rang : 12 • Place : 08</p>
+                <p class="pi-ticket-meta">Quantité : 1 (billet nominatif)</p>
+
+                <div class="pi-ticket-bottom">
+                  <span class="pi-total">Total : <strong>85€</strong></span>
+                  <button class="pi-remove" type="button">Supprimer</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Si tu veux l’état "aucun billet", remplace la carte ci-dessus par : -->
+            <!--
+            <div class="pi-empty-mini">
+              Aucun billet dans le panier pour le moment.
+            </div>
+            -->
+          </section>
+
+          <!-- Réassurance (colonne) -->
+          <div class="pi-reassure-col">
+            <div class="pi-pill"><span class="pi-lock" aria-hidden="true"></span> Paiement sécurisé (SSL 256-bit)</div>
+            <div class="pi-pill">🚚 Livraison 48/72h (Boutique)</div>
+            <div class="pi-pill">↩ Retours 30 jours (hors billets)</div>
+          </div>
+
+          <!-- Résumé sticky -->
+          <section class="pi-card pi-summary">
+            <h2 class="pi-h2">Résumé de votre commande</h2>
+
+            <div class="pi-line"><span>Sous-total Boutique</span><strong>0€</strong></div>
+            <div class="pi-line"><span>Sous-total Billets</span><strong>85€</strong></div>
+            <div class="pi-line"><span>Frais de port</span><strong>—</strong></div>
+            <div class="pi-line"><span>TVA</span><strong>Incluse</strong></div>
+
+            <div class="pi-grand">
+              <span>Total</span>
+              <strong>85€</strong>
+            </div>
+
+            <a class="pi-pay" href="paiement.html">Procéder au paiement</a>
+            <p class="pi-muted2">Ajoutez un article ou un billet pour continuer.</p>
+
+            <!-- Version désactivée (si total = 0) -->
+            <!-- <a class="pi-pay pi-pay-disabled" href="#" aria-disabled="true">Procéder au paiement</a> -->
+          </section>
+
+        </aside>
+
+      </section>
+
+   </main>
+</body>
+</html>

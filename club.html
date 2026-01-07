@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Club</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- HEADER (identique à l'accueil) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html" aria-current="page">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main>
+    <!-- 1) DIRECTION & STAFF -->
+    <section class="section">
+      <div class="container">
+        <div class="club-hero">
+          <img src="image/staff-direction.PNG" alt="FC Zaïrois - Direction & Staff">
+          <div class="club-hero-caption">FC ZAÏROIS - DIRECTION &amp; STAFF</div>
+        </div>
+
+        <h2 class="club-h2">LES MEMBRES AU COEUR DU JEU</h2>
+
+        <div class="org-card">
+          <h3 class="club-h3">ORGANIGRAMME DU FCZ</h3>
+          <img src="image/organigramme-fcz.png" alt="Organigramme du FC Zaïrois">
+        </div>
+      </div>
+    
+    <!-- SECTION DIRECTION & STAFF : image + légende + organigramme. <img> = notion du cours; mise en page et overlays CSS = hors cours (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- 2) RÉTRO -->
+    <section class="section section-panel">
+      <div class="container">
+        <div class="retro-grid">
+          <div class="retro-text">
+            <h3 class="club-h3 big">RÉTRO : 2015, LE JOUR OÙ TOUT A BASCULÉ.</h3>
+            <p class="muted">
+              Auteur : La Rédaction | Tags : Histoire, Archives #Émotion
+            </p>
+
+            <p>
+              “Alors que nous visions la Ligue 2, le vent bon de regarder dans le rétroviseur…”
+            </p>
+            <p>
+              C’était contre la réserve de Créteil. Il fallait gagner pour éviter la chute en Régional 2 lors d’un match mythique sous la grêle :
+              un terrain gorgé d’eau, une pluie battante, et ce fameux 2–0 qui a fait basculer l’histoire du club.
+              Ce jour-là, le FC Zaïrois a compris qu’il pouvait écrire plus grand que lui.
+            </p>
+
+            <a class="btn-inline" href="actualites.html#retro-2015">Lire l’article</a>
+          </div>
+
+          <a class="retro-media" href="actualites.html#retro-2015" aria-label="Aller vers l'article rétro 2015">
+            <img class="retro-img" src="image/retro-2015-celebration.PNG" alt="Joueurs célébrant dans la boue">
+          </a>
+        </div>
+      </div>
+    
+    <!-- SECTION RÉTRO : bloc texte + image cliquable vers 'actualites.html#retro-2015'. Les ancres (#...) = notion du cours; grille CSS asymétrique = hors cours (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- 3) PALMARÈS -->
+    <section class="section">
+      <div class="container">
+        <h3 class="club-h3 big">UN PALMARÈS POUR LA LÉGENDE</h3>
+
+        <div class="palmares-grid">
+          <div class="palmares-gallery">
+            <img src="image/trophies-detail2.PNG" alt="Trophées - détail (2)">
+            <img src="image/trophies-detail.PNG" alt="Détails des trophées du FC Zaïrois">
+          </div>
+
+          <div class="palmares-text">
+            <h4 class="club-h4">PALMARÈS OFFICIEL DU FC ZAÏROIS (Dès 2004)</h4>
+
+            <div class="palmares-cols">
+              <div>
+                <h5 class="club-h5">SECTION MASCULINE</h5>
+
+                <h6 class="club-h6">Championnats Nationaux &amp; Régionaux</h6>
+                <ul class="list">
+                  <li>Champion de National 2 : 2024 (Accession historique en National 1).</li>
+                  <li>Champion de National 3 (Groupe Île-de-France) : 2021.</li>
+                  <li>Champion de Régional 1 (Ligue de Paris Île-de-France) : 2018.</li>
+                  <li>Vainqueur des Barrages de Régional 2 : 2015 (“Match de la Grêle”).</li>
+                </ul>
+
+                <h6 class="club-h6">Coupes</h6>
+                <ul class="list">
+                  <li>Coupe de Paris Île-de-France : Vainqueur en 2019.</li>
+                  <li>Coupe de Seine-Saint-Denis : Triple vainqueur (2010, 2014, 2017).</li>
+                  <li>Coupe de France : 8ème de finale (2023–2024).</li>
+                </ul>
+              </div>
+
+              <div>
+                <h5 class="club-h5">SECTION FÉMININE</h5>
+
+                <h6 class="club-h6">Championnats</h6>
+                <ul class="list">
+                  <li>Championne de Régional 1 : 2023 (Accession en D3 Nationale).</li>
+                  <li>Championne de Régional 2 : 2020.</li>
+                  <li>Championne Départementale (93) : 2016.</li>
+                </ul>
+
+                <h6 class="club-h6">Coupes</h6>
+                <ul class="list">
+                  <li>Coupe de la Ligue Féminine (Région) : Vainqueur en 2022.</li>
+                  <li>Coupe de Seine-Saint-Denis Féminine : Double vainqueur (2018, 2021).</li>
+                </ul>
+
+                <img class="palmares-mini" src="image/trophies-celebration.PNG" alt="Trophées - celebration feminine">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) HISTOIRE DÉTAILLÉE -->
+    <section class="section section-panel">
+      <div class="container">
+        <h2 class="club-h2">L’HISTOIRE DU FC ZAÏROIS</h2>
+
+        <div class="story">
+          <h3 class="club-h3">ACTE I : Les Racines (2008 - 2014)</h3>
+          <p>
+           Plus qu'un club, une famille.
+Au début des années 2000, à Saint-Denis (93), la communauté congolaise est forte, vibrante, mais manque d'un lieu de rassemblement autour du ballon rond.
+En 2004, une poignée d'amis, nostalgiques de la grande équipe du Zaïre de 1974 (la première nation d'Afrique subsaharienne à une Coupe du Monde), décide de créer une équipe. Le nom s'impose de lui-même : le FC Zaïrois.
+Durant la première décennie, le FCZ est avant tout une aventure humaine. On joue sur des terrains stabilisés, on partage la musique Rumba après les matchs, on s'entraide pour trouver du travail. Les résultats sportifs sont secondaires ; le club est un refuge, une famille élargie où l'on parle Lingala et Français, où l'on célèbre l'héritage tout en construisant un avenir en France. Le club navigue alors dans les divisions inférieures de district.
+          </p>
+
+          <h3 class="club-h3">ACTE II : Le Tournant (2015)</h3>
+          <p>
+           Le "Miracle sous la Grêle" et la naissance de la Grinta.
+L'histoire du club aurait pu s'arrêter là, dans l'anonymat du football amateur. La saison 2014-2015 est catastrophique. Le club est au bord de la faillite financière et sportive, menacé de relégation en District.
+Mai 2015. Dernier match de la saison contre la réserve de l'US Créteil. Il faut gagner pour survivre en Régional 2. Les conditions sont dantesques : une pluie glaciale se transforme en grêle sur un terrain boueux, sans tribune, devant une poignée de fidèles transis de froid.
+Le score est de 1-1, le temps additionnel touche à sa fin. Le club est virtuellement mort. C'est alors qu'à la 93ème minute, sur un ultime corner, le capitaine emblématique de l'époque, un certain Hervé Renard (aujourd'hui adjoint de l'équipe première), s'élève dans le ciel de Saint-Denis. Son coup de tête rageur fait trembler les filets.
+Le FCZ est sauvé. Ce jour-là, dans la boue et les larmes, les dirigeants jurent que plus jamais le club ne passera si près du gouffre. L'ADN du FCZ est né : on ne lâche jamais, jusqu'à la dernière seconde.
+
+          </p>
+
+          <h3 class="club-h3">ACTE III : L’Ascension Fulgurante (2016 - 2023)</h3>
+          <p>
+            Le réveil du Léopard.
+Sauvé des eaux, le club se restructure. Une nouvelle direction arrive avec une vision claire : professionnaliser le club tout en gardant son âme populaire.
+Le Stade de la Rumba est rénové, l'académie est structurée pour capter les talents incroyables du 93, et la section féminine est lancée avec ambition. Les résultats ne se font pas attendre.
+S'appuyant sur sa nouvelle "Grinta", le FC Zaïrois enchaîne les montées :
+
+2018 : Champion de Régional 1.
+2021 : Champion de National 3, l'entrée dans le monde fédéral.
+2024 : L'apothéose. Au terme d'une saison irrespirable, le FCZ est sacré champion de National 2 et valide son ticket pour le National 1, l'antichambre du monde professionnel.
+          </p>
+
+          <h3 class="club-h3">ACTE IV : Un nouvel horizon (2024 - ...)</h3>
+          <p>
+            Le "Rêve Dionysien" aux portes du professionnalisme.
+Aujourd'hui, le FC Zaïrois n'est plus une surprise, c'est une force. Le club est devenu le symbole d'une réussite hybride : celle qui mêle la rigueur tactique européenne à la créativité et la puissance athlétique héritées du football africain.
+Avec des figures comme Mamadou Sakho ou Kevin Bakambu qui viennent encadrer les jeunes pépites locales, l'équipe masculine vise la Ligue 2. Les Féminines, elles aussi, frappent à la porte de la D2.
+Dans les travées du Stade de la Rumba, où résonnent les chants des "Léopards Noirs", une devise s'est imposée :
+"Ici, c'est la Rumba. Ici, c'est le combat."
+L'histoire ne fait que commencer.
+
+          </p>
+        </div>
+      </div>
+    
+    <!-- SECTION PALMARÈS : listes <ul><li> (notion du cours) + galerie d’images. Mise en colonnes CSS = hors cours (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- 5) PRÉSIDENT -->
+    <section class="section" id="mot-du-president">
+      <div class="container">
+        <h2 class="club-h2">PRÉSIDENT</h2>
+
+        <div class="president">
+          <img src="image/portrait-president-bakala.PNG" alt="Portrait du président Jean-Paul Bakala">
+          <div class="president-name">
+            <h3>JEAN-PAUL BAKALA</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section class="section stade-section" id="stade">
+<span id="close" class="sr-only" aria-hidden="true"></span>
+  <div class="container">
+    <h2 class="section-title">STADE DE LA RUMBA</h2>
+
+    <div class="stade-grid">
+      <!-- Carte identité -->
+      <article class="stade-card">
+        <h3 class="stade-card-title">Identité du Club</h3>
+
+        <ul class="identity-list">
+          <li><span class="k">Nom complet</span><span class="v">Football Club Zaïrois (FCZ)</span></li>
+          <li><span class="k">Surnom</span><span class="v">“Les Léopards noirs”</span></li>
+          <li><span class="k">Date de fondation</span><span class="v">2004</span></li>
+          <li><span class="k">Couleurs</span><span class="v">Noir (maillot) + bleu, Bleu (short), Noir (bas)</span></li>
+          <li><span class="k">Stade</span><span class="v">Stade de la Rumba — Capacité : 4 500 places</span></li>
+          <li><span class="k">Siège social</span><span class="v">Saint-Denis (fictif)</span></li>
+          <li><span class="k">Devise</span><span class="v">“Paix, Justice, Victoire”</span></li>
+        </ul>
+
+        <p class="identity-note">
+          Hommage au drapeau du Zaïre/RDC : l’ADN du club est un mélange de fierté, de travail et de ferveur populaire.
+        </p>
+      </article>
+
+      <!-- Carte interactive (inspirée Real Madrid) -->
+      <article class="stade-card stade-visual">
+        <h3 class="stade-card-title">Visualiser le stade</h3>
+
+        <!-- Image de fond (plan d'ensemble / vue drone) -->
+        <div class="stade-map" style="--map: url('image/plan-ensemble.jpg');">
+          <!-- Hotspots (positions à ajuster si besoin) -->
+          <a class="hotspot" href="#stade-media-1" style="--x: 18%; --y: 28%;">
+            <span class="hot-ic">▶</span> 1 — Extérieur (vue drone)
+          </a>
+
+          <a class="hotspot" href="#stade-media-2" style="--x: 14%; --y: 62%;">
+            <span class="hot-ic">▶</span> 2 — Intérieur (tribune)
+          </a>
+
+          <a class="hotspot" href="#stade-media-3" style="--x: 70%; --y: 26%;">
+            <span class="hot-ic">▶</span> 3 — Intérieur (vestiaires)
+          </a>
+
+          <a class="hotspot" href="#stade-media-4" style="--x: 72%; --y: 70%;">
+            <span class="hot-ic">▶</span> 4 — Plan (entrée / accès)
+          </a>
+
+          <a class="hotspot hotspot-video" href="#stade-media-5" style="--x: 42%; --y: 18%;">
+            <span class="hot-ic">▶</span> Vidéo A — Ambiance
+          </a>
+
+          <a class="hotspot hotspot-video" href="#stade-media-6" style="--x: 50%; --y: 82%;">
+            <span class="hot-ic">▶</span> Vidéo B — Visite
+          </a>
+        </div>
+
+        <p class="stade-hint">Venez trembler au Stade de la Rumba</code>.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- =================== LIGHTBOX (CSS only avec :target) =================== -->
+
+  <!-- 1 -->
+  <div class="lightbox" id="stade-media-1" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Extérieur — Vue drone</h3>
+      <img src="image/exterieur-drone.jpg" alt="Vue drone du Stade de la Rumba">
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="lightbox" id="stade-media-2" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Intérieur — Tribune</h3>
+      <img src="image/interieur-tribune.jpg" alt="Intérieur tribune du Stade de la Rumba">
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="lightbox" id="stade-media-3" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Intérieur — Vestiaires</h3>
+      <img src="image/interieur-vestiaires.jpg" alt="Vestiaires du Stade de la Rumba">
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="lightbox" id="stade-media-4" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Plan — Accès / Entrée</h3>
+      <img src="image/plan-acces.jpg" alt="Plan d'accès du Stade de la Rumba">
+    </div>
+  </div>
+
+  <!-- 5 (vidéo) -->
+  <div class="lightbox" id="stade-media-5" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Vidéo A — Ambiance</h3>
+      <video class="lightbox-video" controls>
+        <source src="image/ambiance.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+    </div>
+  </div>
+
+  <!-- 6 (vidéo) -->
+  <div class="lightbox" id="stade-media-6" aria-hidden="true">
+    <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+    <div class="lightbox-content">
+      <h3>Vidéo B — Visite</h3>
+      <video class="lightbox-video" controls>
+        <source src="image/visite.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+    </div>
+  </div>
+</section>
+
+
+<!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    
+    <!-- SECTION PARTENAIRES : affiche une rangée de logos partenaires. HTML : images + mise en page via CSS (images = notion du cours; mise en page flex/grid = hors cours, aide IA Claude/YouTube). -->
+</section>
+
+  </main>
+</body>
+</html>

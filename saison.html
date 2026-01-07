@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Saison</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html" aria-current="page">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+<!-- FILTRE SAISON (radios cachés) : 'CSS only filter' avec :checked. Hors cours (aide IA Claude / YouTube). -->
+
+
+  <!-- FILTRE (CSS only) -->
+  <input class="sr-only" type="radio" name="season-filter" id="s-all" checked>
+  <input class="sr-only" type="radio" name="season-filter" id="s-men">
+  <input class="sr-only" type="radio" name="season-filter" id="s-women">
+
+  <div class="container season-toolbar">
+    <details class="sort-menu">
+      <summary class="sort-btn" aria-label="Filtrer saison">
+        <svg class="sort-ic" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5h18M6 12h12M10 19h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="sort-text">Filtrer</span>
+      </summary>
+      <div class="sort-panel">
+        <div class="sort-block">
+          <div class="sort-title">Afficher</div>
+          <label class="sort-opt" for="s-all">Tous</label>
+          <label class="sort-opt" for="s-men">Masculin</label>
+          <label class="sort-opt" for="s-women">Féminin</label>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <main class="season-page">
+
+    <!-- ===================== MASCULIN (N1) ===================== -->
+    <section class="section season-block season-men">
+      <div class="container">
+        <header class="season-head">
+          <div>
+            <h1 class="page-title">SAISON</h1>
+            <p class="page-sub">Masculin — Saison 2025/2026</p>
+          </div>
+        </header>
+
+        <h2 class="season-h2">DERNIERS RÉSULTATS — JOURNÉE 34</h2>
+        <div class="scores-strip" aria-label="Derniers résultats masculin">
+          <img src="image/mscore1.png" alt="Résultat 1" loading="lazy">
+          <img src="image/mscore2.png" alt="Résultat 2" loading="lazy">
+          <img src="image/mscore3.png" alt="Résultat 3" loading="lazy">
+          <img src="image/mscore4.png" alt="Résultat 4" loading="lazy">
+          <img src="image/mscore5.png" alt="Résultat 5" loading="lazy">
+        </div>
+
+        <h2 class="season-h2">CALENDRIER &amp; RÉSULTATS</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>J.</th>
+                <th>Adv.</th>
+                <th>Lieu</th>
+                <th>Contexte / Enjeu</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Ven 23 Fév</td><td>J23</td><td>SO Cholet</td><td>🚌 Ext.</td><td>Un match piège chez un relégable qui joue sa survie.</td></tr>
+              <tr><td>Ven 01 Mar</td><td>J24</td><td>Chamois Niortais</td><td>🏠 Dom.</td><td>Revanche. (Défaite 0-1 à l'aller).</td></tr>
+              <tr><td>Ven 08 Mar</td><td>J25</td><td>Dijon FCO ⭐</td><td>🚌 Ext.</td><td>Choc. Le 4ème du championnat. Un tournant.</td></tr>
+              <tr><td>Ven 15 Mar</td><td>J26</td><td>Marignane GCB</td><td>🏠 Dom.</td><td>Victoire impérative à domicile.</td></tr>
+              <tr><td>Ven 22 Mar</td><td>J27</td><td>SAS Épinal</td><td>🚌 Ext.</td><td>Attention au relâchement avant le “Big Match”.</td></tr>
+              <tr><td>Ven 29 Mar</td><td>J28</td><td>RED STAR FC ⭐⭐</td><td>🏠 Dom.</td><td><strong>LA FINALE DU CHAMPIONNAT.</strong> Le 1er contre le 2ème au Stade de la Rumba.</td></tr>
+              <tr><td>Ven 05 Avr</td><td>J29</td><td>US Orléans</td><td>🚌 Ext.</td><td>Déplacement chez une équipe solide défensivement.</td></tr>
+              <tr><td>Ven 12 Avr</td><td>J30</td><td>FC Rouen</td><td>🏠 Dom.</td><td>Un historique club normand, match physique.</td></tr>
+              <tr><td>Ven 19 Avr</td><td>J31</td><td>Le Mans FC</td><td>🚌 Ext.</td><td>Jouer au MMArena est toujours difficile.</td></tr>
+              <tr><td>Ven 26 Avr</td><td>J32</td><td>FC Martigues</td><td>🏠 Dom.</td><td>Dernier match à domicile de la phase régulière ?</td></tr>
+              <tr><td>Ven 03 Mai</td><td>J33</td><td>FC Sochaux ⭐</td><td>🚌 Ext.</td><td>Choc. Déplacement à Bonal pour l'avant-dernière journée !</td></tr>
+              <tr><td>Ven 17 Mai</td><td>J34</td><td>FC Versailles</td><td>🏠 Dom.</td><td>Le Final. Fête de la montée ou barrage ?</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="season-h2">CLASSEMENT — National 1</h2>
+        <div class="table-wrap">
+          <table class="table-dark table-compact">
+            <thead>
+              <tr>
+                <th>Pos</th><th>Équipe</th><th>Pts</th><th>J</th><th>G</th><th>N</th><th>P</th><th>Diff</th><th>Forme</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>🟢 Red Star FC</td><td>45</td><td>22</td><td>13</td><td>6</td><td>3</td><td>18</td><td>V-N-V-V-V</td></tr>
+              <tr><td>2</td><td>🟢 FC Zaïrois</td><td>45</td><td>22</td><td>13</td><td>6</td><td>3</td><td>16</td><td>V-V-V-N-V</td></tr>
+              <tr><td>3</td><td>FC Sochaux</td><td>43</td><td>22</td><td>12</td><td>7</td><td>3</td><td>14</td><td>V-N-V-D-N</td></tr>
+              <tr><td>4</td><td>Dijon FCO</td><td>40</td><td>22</td><td>11</td><td>7</td><td>4</td><td>9</td><td>N-V-N-V-D</td></tr>
+              <tr><td>5</td><td>Nîmes Olympique</td><td>38</td><td>22</td><td>10</td><td>8</td><td>4</td><td>6</td><td>D-V-V-N-V</td></tr>
+              <tr><td>6</td><td>Le Mans FC</td><td>35</td><td>22</td><td>9</td><td>8</td><td>5</td><td>4</td><td>V-D-N-V-N</td></tr>
+              <tr><td>7</td><td>US Orléans</td><td>33</td><td>22</td><td>8</td><td>9</td><td>5</td><td>2</td><td>N-N-N-V-D</td></tr>
+              <tr><td>8</td><td>FC Versailles</td><td>31</td><td>22</td><td>8</td><td>7</td><td>7</td><td>1</td><td>V-D-V-D-V</td></tr>
+              <tr><td>9</td><td>AS Nancy</td><td>30</td><td>22</td><td>7</td><td>9</td><td>6</td><td>0</td><td>D-N-N-N-V</td></tr>
+              <tr><td>10</td><td>FC Rouen</td><td>29</td><td>22</td><td>7</td><td>8</td><td>7</td><td>-2</td><td>V-D-D-V-N</td></tr>
+              <tr><td>11</td><td>LB Châteauroux</td><td>27</td><td>22</td><td>6</td><td>9</td><td>7</td><td>-3</td><td>N-N-D-V-D</td></tr>
+              <tr><td>12</td><td>FC Martigues</td><td>25</td><td>22</td><td>6</td><td>7</td><td>9</td><td>-5</td><td>D-V-D-D-V</td></tr>
+              <tr><td>13</td><td>US Avranches</td><td>22</td><td>22</td><td>5</td><td>7</td><td>10</td><td>-8</td><td>N-D-V-N-D</td></tr>
+              <tr><td>14</td><td>Villefranche</td><td>20</td><td>22</td><td>4</td><td>8</td><td>10</td><td>-9</td><td>D-D-N-D-N</td></tr>
+              <tr><td>15</td><td>SO Cholet</td><td>18</td><td>22</td><td>4</td><td>6</td><td>12</td><td>-11</td><td>V-D-D-D-D</td></tr>
+              <tr><td>16</td><td>🔴 Marignane GCB</td><td>16</td><td>22</td><td>3</td><td>7</td><td>12</td><td>-12</td><td>D-N-D-N-D</td></tr>
+              <tr><td>17</td><td>🔴 SAS Épinal</td><td>15</td><td>22</td><td>3</td><td>6</td><td>13</td><td>-14</td><td>D-D-V-D-N</td></tr>
+              <tr><td>18</td><td>🔴 GOAL FC</td><td>12</td><td>22</td><td>2</td><td>6</td><td>14</td><td>-18</td><td>D-D-D-D-D</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h2 class="season-h2 small">MEILLEURS BUTEURS</h2>
+            <div class="table-wrap">
+              <table class="table-dark table-compact">
+                <thead>
+                  <tr><th>Rang</th><th>Joueur</th><th>Club</th><th>Buts</th><th>Dont Pen.</th><th>Matchs</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Kevin Bakambu</td><td>FC Zaïrois</td><td>14</td><td>2</td><td>21</td></tr>
+                  <tr><td>2</td><td>Hacène Benali</td><td>Red Star FC</td><td>13</td><td>1</td><td>22</td></tr>
+                  <tr><td>3</td><td>Kévin Zohi</td><td>FC Sochaux</td><td>11</td><td>0</td><td>20</td></tr>
+                  <tr><td>4</td><td>Trésor Lualua</td><td>FC Zaïrois</td><td>9</td><td>3</td><td>22</td></tr>
+                  <tr><td>5</td><td>Zakaria Fdaouch</td><td>Dijon FCO</td><td>8</td><td>0</td><td>22</td></tr>
+                  <tr><td>6</td><td>Orphé Mbina</td><td>Nîmes Ol.</td><td>8</td><td>1</td><td>19</td></tr>
+                  <tr><td>7</td><td>Adrian Dabasse</td><td>US Orléans</td><td>7</td><td>0</td><td>21</td></tr>
+                  <tr><td>8</td><td>Chris Malonga</td><td>FC Zaïrois</td><td>6</td><td>0</td><td>18</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <h2 class="season-h2 small">MEILLEURS PASSEURS</h2>
+            <div class="table-wrap">
+              <table class="table-dark table-compact">
+                <thead>
+                  <tr><th>Rang</th><th>Joueur</th><th>Club</th><th>Passes D.</th><th>Matchs</th><th>Ratio</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Trésor Lualua</td><td>FC Zaïrois</td><td>10</td><td>22</td><td>0.45</td></tr>
+                  <tr><td>2</td><td>Merwan Ifnaoui</td><td>Red Star FC</td><td>8</td><td>21</td><td>0.38</td></tr>
+                  <tr><td>3</td><td>Bryan Soumaré</td><td>Dijon FCO</td><td>7</td><td>20</td><td>0.35</td></tr>
+                  <tr><td>4</td><td>Gaëtan Perrin</td><td>FC Sochaux</td><td>7</td><td>22</td><td>0.32</td></tr>
+                  <tr><td>5</td><td>Enzo Rossi</td><td>FC Zaïrois</td><td>6</td><td>19</td><td>0.31</td></tr>
+                  <tr><td>6</td><td>Damien Durand</td><td>Red Star FC</td><td>5</td><td>18</td><td>0.27</td></tr>
+                  <tr><td>7</td><td>Isaac Mputu</td><td>FC Zaïrois</td><td>5</td><td>20</td><td>0.25</td></tr>
+                  <tr><td>8</td><td>Alexandre Vincent</td><td>Le Mans FC</td><td>5</td><td>21</td><td>0.23</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="season-h2">CLASSEMENT DES GARDIENS</h2>
+        <div class="table-wrap">
+          <table class="table-dark table-compact">
+            <thead>
+              <tr>
+                <th>Rang</th><th>Joueur</th><th>Club</th><th>Clean Sheets</th><th>Buts Enc.</th><th>Matchs</th><th>% Sans but</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Q. Beunardeau</td><td>Red Star FC</td><td>11</td><td>16</td><td>22</td><td>50%</td></tr>
+              <tr><td>2</td><td>Lucas Morel</td><td>FC Zaïrois</td><td>10</td><td>16</td><td>19</td><td>52%</td></tr>
+              <tr><td>3</td><td>Baptiste Valette</td><td>FC Sochaux</td><td>8</td><td>20</td><td>21</td><td>38%</td></tr>
+              <tr><td>4</td><td>Saturnin Allagbé</td><td>Dijon FCO</td><td>7</td><td>22</td><td>22</td><td>31%</td></tr>
+              <tr><td>5</td><td>Lucas Lavallée</td><td>US Avranches</td><td>6</td><td>28</td><td>20</td><td>30%</td></tr>
+              <tr><td>6</td><td>Simon Kidiaba</td><td>FC Zaïrois</td><td>2</td><td>2</td><td>3</td><td>66%</td></tr>
+              <tr><td>7</td><td>Axel Maraval</td><td>FC Rouen</td><td>5</td><td>21</td><td>22</td><td>22%</td></tr>
+              <tr><td>8</td><td>Alexis Sauvage</td><td>AS Nancy</td><td>4</td><td>24</td><td>18</td><td>22%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    
+    <!-- SECTION SAISON MASCULIN : bande d’images + tableau <table> (tableaux = notion du cours). Styles modernes (table-dark, wraps) = CSS hors cours (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- ===================== FÉMININ (D3) ===================== -->
+    <section class="section season-block season-women">
+      <div class="container">
+        <header class="season-head">
+          <div>
+            <h1 class="page-title">SAISON</h1>
+            <p class="page-sub">Pôle féminin — Saison 2025/2026</p>
+          </div>
+        </header>
+
+        <h2 class="season-h2">DERNIERS RÉSULTATS — JOURNÉE 38</h2>
+        <div class="scores-strip" aria-label="Derniers résultats féminin">
+          <img src="image/Score-1.png" alt="Résultat 1" loading="lazy">
+          <img src="image/Score-2.png" alt="Résultat 2" loading="lazy">
+          <img src="image/Score-3.png" alt="Résultat 3" loading="lazy">
+          <img src="image/Score-4.png" alt="Résultat 4" loading="lazy">
+          <img src="image/Score-5.png" alt="Résultat 5" loading="lazy">
+        </div>
+
+        <h2 class="season-h2">CALENDRIER</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Date</th><th>Journée</th><th>Rencontre</th><th>Lieu</th><th>Enjeu / Contexte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>22 Fév.</td><td>J23</td><td>FC Zaïrois vs RC Roubaix</td><td>Domicile</td><td>Consolider la 3ème place.</td></tr>
+              <tr><td>08 Mars</td><td>J24</td><td>SM Caen vs FC Zaïrois</td><td>Extérieur</td><td>Choc de haut de tableau contre le 5ème.</td></tr>
+              <tr><td>15 Mars</td><td>J25</td><td>FC Zaïrois vs US Saint-Malo</td><td>Domicile</td><td>Match charnière contre une équipe en lutte pour le maintien.</td></tr>
+              <tr><td>29 Mars</td><td>J26</td><td>CPB Bréquigny vs FC Zaïrois</td><td>Extérieur</td><td><strong>LE CHOC</strong> : Duel direct contre le 2ème pour le podium.</td></tr>
+              <tr><td>05 Avril</td><td>J27</td><td>FC Zaïrois vs RC Lens</td><td>Domicile</td><td><strong>LE SOMMET</strong> : Réception du leader au Stade de la Rumba.</td></tr>
+              <tr><td>12 Avril</td><td>J28</td><td>Bourges Foot 18 vs FC Zaïrois</td><td>Extérieur</td><td>Déplacement périlleux chez un candidat au Top 4.</td></tr>
+              <tr><td>19 Avril</td><td>J29</td><td>FC Zaïrois vs FC Nantes B</td><td>Domicile</td><td>Réception de la réserve nantaise, équipe joueuse.</td></tr>
+              <tr><td>03 Mai</td><td>J30</td><td>AJ Auxerre vs FC Zaïrois</td><td>Extérieur</td><td>Gérer la pression du money-time en Bourgogne.</td></tr>
+              <tr><td>10 Mai</td><td>J31</td><td>FC Zaïrois vs Le Havre AC B</td><td>Domicile</td><td>Dernier match à domicile contre une réserve de D1.</td></tr>
+              <tr><td>24 Mai</td><td>J32</td><td>Stade Brestois 29 vs FC Zaïrois</td><td>Extérieur</td><td>Voyage difficile en Bretagne pour le sprint final.</td></tr>
+              <tr><td>31 Mai</td><td>J33</td><td>FC Zaïrois vs US Orléans</td><td>Domicile</td><td>Dernier match à domicile : Communion avec le public.</td></tr>
+              <tr><td>07 Juin</td><td>J34</td><td>Angers CBAF vs FC Zaïrois</td><td>Extérieur</td><td><strong>L’APOTHÉOSE</strong> : Possible match pour la montée ou le titre.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="season-h2">CLASSEMENT GÉNÉRAL</h2>
+        <div class="table-wrap">
+          <table class="table-dark table-compact">
+            <thead>
+              <tr>
+                <th>Pos</th><th>Équipe</th><th>Pts</th><th>J</th><th>G</th><th>N</th><th>P</th><th>Diff</th><th>Forme</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>🟢 RC Lens</td><td>50</td><td>22</td><td>16</td><td>2</td><td>4</td><td>32</td><td>V-V-V-N-V</td></tr>
+              <tr><td>2</td><td>CPB Bréquigny</td><td>48</td><td>22</td><td>15</td><td>3</td><td>4</td><td>28</td><td>V-N-V-V-D</td></tr>
+              <tr><td>3</td><td>FC Zaïrois</td><td>46</td><td>22</td><td>14</td><td>4</td><td>4</td><td>21</td><td>V-V-N-V-V</td></tr>
+              <tr><td>4</td><td>Bourges Foot 18</td><td>42</td><td>22</td><td>12</td><td>6</td><td>4</td><td>18</td><td>N-V-D-V-V</td></tr>
+              <tr><td>5</td><td>SM Caen</td><td>39</td><td>22</td><td>11</td><td>6</td><td>5</td><td>12</td><td>V-D-V-N-N</td></tr>
+              <tr><td>6</td><td>FC Nantes B</td><td>36</td><td>22</td><td>10</td><td>6</td><td>6</td><td>9</td><td>D-V-V-V-D</td></tr>
+              <tr><td>7</td><td>RC Roubaix</td><td>34</td><td>22</td><td>9</td><td>7</td><td>6</td><td>5</td><td>N-N-V-D-V</td></tr>
+              <tr><td>8</td><td>AJ Auxerre</td><td>31</td><td>22</td><td>8</td><td>7</td><td>7</td><td>2</td><td>V-N-D-N-V</td></tr>
+              <tr><td>9</td><td>Le Havre AC B</td><td>29</td><td>22</td><td>8</td><td>5</td><td>9</td><td>-1</td><td>D-V-D-V-D</td></tr>
+              <tr><td>10</td><td>Stade Brestois 29</td><td>28</td><td>22</td><td>7</td><td>7</td><td>8</td><td>-3</td><td>N-D-V-N-N</td></tr>
+              <tr><td>11</td><td>US Orléans</td><td>26</td><td>22</td><td>7</td><td>5</td><td>10</td><td>-5</td><td>V-D-D-V-D</td></tr>
+              <tr><td>12</td><td>Angers CBAF</td><td>24</td><td>22</td><td>6</td><td>6</td><td>10</td><td>-8</td><td>D-N-D-V-N</td></tr>
+              <tr><td>13</td><td>Issy FF</td><td>22</td><td>22</td><td>5</td><td>7</td><td>10</td><td>-11</td><td>N-D-V-D-D</td></tr>
+              <tr><td>14</td><td>US Saint-Malo</td><td>20</td><td>22</td><td>5</td><td>5</td><td>12</td><td>-14</td><td>D-V-D-N-D</td></tr>
+              <tr><td>15</td><td>CA Paris</td><td>18</td><td>22</td><td>4</td><td>6</td><td>12</td><td>-16</td><td>N-N-D-D-V</td></tr>
+              <tr><td>16</td><td>🔴 AAS Sarcelles</td><td>16</td><td>22</td><td>4</td><td>4</td><td>14</td><td>-20</td><td>D-D-D-V-D</td></tr>
+              <tr><td>17</td><td>🔴 ESO La Roche</td><td>13</td><td>22</td><td>3</td><td>4</td><td>15</td><td>-24</td><td>D-D-V-D-D</td></tr>
+              <tr><td>18</td><td>🔴 VGA Saint-Maur</td><td>10</td><td>22</td><td>2</td><td>4</td><td>16</td><td>-25</td><td>D-D-D-D-N</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h2 class="season-h2 small">MEILLEURES BUTEUSES</h2>
+            <div class="table-wrap">
+              <table class="table-dark table-compact">
+                <thead><tr><th>Rang</th><th>Joueuse</th><th>Club</th><th>Buts</th><th>Dont Pen.</th><th>Matchs</th></tr></thead>
+                <tbody>
+                  <tr><td>1</td><td>Sarah Cambot</td><td>RC Lens</td><td>19</td><td>3</td><td>22</td></tr>
+                  <tr><td>2</td><td>Ruth Kipoyi</td><td>FC Zaïrois</td><td>17</td><td>1</td><td>21</td></tr>
+                  <tr><td>3</td><td>Marlyse Ngo Ndoumbouk</td><td>CPB Bréquigny</td><td>15</td><td>2</td><td>20</td></tr>
+                  <tr><td>4</td><td>Namnata Traoré</td><td>Bourges Foot</td><td>12</td><td>0</td><td>22</td></tr>
+                  <tr><td>5</td><td>Ashley Nguemo</td><td>FC Zaïrois</td><td>9</td><td>0</td><td>18</td></tr>
+                  <tr><td>6</td><td>Tracy Nkodia</td><td>SM Caen</td><td>9</td><td>1</td><td>21</td></tr>
+                  <tr><td>7</td><td>Lina Ben Arfa</td><td>FC Zaïrois</td><td>8</td><td>4</td><td>22</td></tr>
+                  <tr><td>8</td><td>Adja Lahaye</td><td>FC Nantes B</td><td>8</td><td>0</td><td>19</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <h2 class="season-h2 small">MEILLEURES PASSEUSES</h2>
+            <div class="table-wrap">
+              <table class="table-dark table-compact">
+                <thead><tr><th>Rang</th><th>Joueuse</th><th>Club</th><th>Passes D.</th><th>Matchs</th></tr></thead>
+                <tbody>
+                  <tr><td>1</td><td>Lina Ben Arfa</td><td>FC Zaïrois</td><td>11</td><td>22</td></tr>
+                  <tr><td>2</td><td>Emma Smaali</td><td>RC Lens</td><td>9</td><td>21</td></tr>
+                  <tr><td>3</td><td>Prisca Matondo</td><td>FC Zaïrois</td><td>8</td><td>20</td></tr>
+                  <tr><td>4</td><td>Juliette Chotard</td><td>CPB Bréquigny</td><td>7</td><td>22</td></tr>
+                  <tr><td>5</td><td>Lou Méry</td><td>Bourges Foot</td><td>7</td><td>19</td></tr>
+                  <tr><td>6</td><td>Grâce Kazadi</td><td>FC Zaïrois</td><td>6</td><td>21</td></tr>
+                  <tr><td>7</td><td>Pauline Cousin</td><td>RC Lens</td><td>6</td><td>18</td></tr>
+                  <tr><td>8</td><td>Tatiana Solanet</td><td>SM Caen</td><td>5</td><td>22</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="season-h2">CLASSEMENT DES GARDIENNES</h2>
+        <div class="table-wrap">
+          <table class="table-dark table-compact">
+            <thead>
+              <tr><th>Rang</th><th>Gardienne</th><th>Club</th><th>Clean Sheets</th><th>Buts Enc.</th><th>Matchs</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Marion Mancion</td><td>RC Lens</td><td>12</td><td>14</td><td>22</td></tr>
+              <tr><td>2</td><td>Manon Lecomte</td><td>FC Zaïrois</td><td>10</td><td>15</td><td>20</td></tr>
+              <tr><td>3</td><td>Steffi De Jesus</td><td>CPB Bréquigny</td><td>9</td><td>18</td><td>21</td></tr>
+              <tr><td>4</td><td>Emmeline Mainguy</td><td>Bourges Foot</td><td>8</td><td>20</td><td>22</td></tr>
+              <tr><td>5</td><td>Jade Hounsa</td><td>SM Caen</td><td>7</td><td>22</td><td>20</td></tr>
+              <tr><td>6</td><td>Divine Masuaku</td><td>FC Zaïrois</td><td>2</td><td>1</td><td>2</td></tr>
+              <tr><td>7</td><td>Mélodie Carré</td><td>FC Nantes B</td><td>5</td><td>24</td><td>18</td></tr>
+              <tr><td>8</td><td>Olesya Arsenieva</td><td>Le Havre AC B</td><td>4</td><td>26</td><td>21</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    
+    <!-- SECTION SAISON FÉMININ : même logique (tableau + images). Filtre via radios = hors cours. -->
+</section>
+
+   <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    
+    <!-- SECTION PARTENAIRES : affiche une rangée de logos partenaires. HTML : images + mise en page via CSS (images = notion du cours; mise en page flex/grid = hors cours, aide IA Claude/YouTube). -->
+</section>
+
+
+  </main>
+</body>
+</html>

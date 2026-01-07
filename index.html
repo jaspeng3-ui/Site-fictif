@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Accueil</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Burger (mobile) -->
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+      
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Actualité</h2>
+          <a class="section-link" href="actualites.html">Voir tout</a>
+        </div>
+
+        <article class="feature">
+          <a class="feature-media" href="actualites.html#interview-tresor">
+            <img src="image/Conferencepresse.png" alt="Interview meneur de jeu FC Zaïrois">
+          </a>
+
+          <div class="feature-body">
+            <h3>
+              <a href="actualites.html#interview-tresor">
+                Meilleur passeur du championnat (10 assistances), le meneur de jeu du FCZ revient sur sa forme étincelante…
+              </a>
+            </h3>
+            <p>
+              Extrait : Site Officiel : Trésor, l’équipe tourne à plein régime avec 4 victoires sur les 5 derniers matchs.
+              Le coach Mbemba insiste beaucoup sur la solidarité… Quand je vois les courses que font Thomas (Dubois) ou
+              Youssouf (N’Diaye) pour récupérer les ballons, ça me donne envie de leur donner des caviars.
+            </p>
+          </div>
+        </article>
+
+        <div class="news-grid">
+          <a class="news-card" href="actualites.html#feminines-d3">
+            <img src="image/actu-feminine.png" alt="Équipe féminine FC Zaïrois">
+            <h3>FC Zaïrois Féminin : Les “Léopardes” rugissent d’ambition en D3 !</h3>
+          </a>
+
+          <a class="news-card" href="actualites.html#resultat-nancy">
+            <img src="image/actu-match-nancy.png" alt="Célébration victoire contre Nancy">
+            <h3>News Match : Une victoire au forceps contre Nancy ! (2-1)</h3>
+          </a>
+
+          <a class="news-card" href="actualites.html#u19-gambardella">
+            <img src="image/actu-u19-gambardella.png" alt="Équipe U19 en compétition">
+            <h3>Jeunes : Les U19 Nationaux qualifiés pour les 8èmes de Gambardella !</h3>
+          </a>
+
+          <a class="news-card" href="actualites.html#portrait-mbemba">
+            <img src="image/actu-coach-mbemba.png" alt="Alain Mbemba en causerie technique">
+            <h3>Alain Mbemba : Le chef d’orchestre du “Rêve Dionysien”.</h3>
+          </a>
+        </div>
+      </div>
+    
+    <!-- SECTION ACTUALITÉ : bloc principal (titre + article vedette + 4 cartes). Liens <a> et images <img> = notions du cours; grille CSS = hors cours (aide IA Claude / YouTube). -->
+</section>
+
+    <!-- SECTION MATCH / BILLETTERIE -->
+    <section class="section section-panel">
+      <div class="container">
+        <div class="section-title">
+          <h2>Match</h2>
+          <a class="section-link" href="billetterie.html">Billetterie</a>
+        </div>
+
+        <div class="match-row" aria-label="Liste des matchs (défilement horizontal)">
+          <!-- J23 -->
+          <article class="match-card">
+            <div class="match-vs">
+              <img src="https://www.asnl.net/upload/images/logos/national/Cholet.png" alt="SOC">
+              <span class="vs">VS</span>
+              <img src="image/logo_club.png" alt="FC Zaïrois">
+            </div>
+            <h3>Journée 23 <span>• Nationale 1</span></h3>
+            <ul class="match-info">
+              <li>📅 23 Février, 17h30</li>
+              <li>📍 Stade Omnisports, Jean Bouin</li>
+            </ul>
+            <a class="match-cta" href="billetterie.html#match-j23">Billetterie…</a>
+          </article>
+
+          <!-- J24 -->
+          <article class="match-card">
+            <div class="match-vs">
+              <img src="image/logo_club.png" alt="FC Zaïrois">
+              <span class="vs">VS</span>
+              <img src="image/R.png" alt="Chamois Niortais">
+            </div>
+            <h3>Journée 24 <span>• Nationale 1</span></h3>
+            <ul class="match-info">
+              <li>📅 01 Mars, 19h30</li>
+              <li>📍 Stade de la Rumba</li>
+            </ul>
+            <a class="match-cta" href="billetterie.html#match-j24">Billetterie…</a>
+          </article>
+
+          <!-- J25 -->
+          <article class="match-card">
+            <div class="match-vs">
+              <img src="https://i0.wp.com/www.parisfans.fr/wp-content/uploads/2018/02/Logo_Dijon_Football_Cote_dOr.png?fit=939%2C1024" alt="DFCO">
+              <span class="vs">VS</span>
+              <img src="image/logo_club.png" alt="FC Zaïrois">
+            </div>
+            <h3>Journée 25 <span>• Nationale 1</span></h3>
+            <ul class="match-info">
+              <li>📅 08 Mars, 20h00</li>
+              <li>📍 Stade Gaston-Gérard</li>
+            </ul>
+            <a class="match-cta" href="billetterie.html#match-j25">Billetterie…</a>
+          </article>
+
+          <!-- J26 -->
+          <article class="match-card">
+            <div class="match-vs">
+              <img src="image/logo_club.png" alt="FC Zaïrois">
+              <span class="vs">VS</span>
+              <img src="https://assets-fr.imgfoot.com/media/cache/60x60/mgcb-6613fff997681.png" alt="Marignane GCB">
+            </div>
+            <h3>Journée 26 <span>• Nationale 1</span></h3>
+            <ul class="match-info">
+              <li>📅 15 Mars, 19h30</li>
+              <li>📍 Stade de la Rumba</li>
+            </ul>
+            <a class="match-cta" href="billetterie.html#match-j26">Billetterie…</a>
+          </article>
+
+          <!-- J27 -->
+          <article class="match-card">
+            <div class="match-vs">
+              <img src="https://th.bing.com/th/id/R.dd15914938dfdaab2dcbcde1b8fff693?rik=3cURH9Ze87Bmug&pid=ImgRaw&r=0" alt="SAS Épinal">
+              <span class="vs">VS</span>
+              <img src="image/logo_club.png" alt="FC Zaïrois">
+            </div>
+            <h3>Journée 27 <span>• Nationale 1</span></h3>
+            <ul class="match-info">
+              <li>📅 22 Mars, 20h00</li>
+              <li>📍 Stade de la Colom…</li>
+            </ul>
+            <a class="match-cta" href="billetterie.html#match-j27">Billetterie…</a>
+          </article>
+        </div>
+      </div>
+    
+    <!-- SECTION MATCH / BILLETTERIE : liste de matchs en 'slider' horizontal. Liens vers billetterie = notion du cours; défilement horizontal + scroll-snap en CSS = hors cours (aide IA Claude/YouTube). -->
+</section>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Officiel Boutique</h2>
+          <span class="section-sub">Équipements</span>
+        </div>
+
+        <div class="shop-grid">
+          <article class="shop-card">
+            <img src="image/shop-maillots.png" alt="Maillots officiels saison 25/26">
+            <div class="shop-body">
+              <h3>TOUS LES MAILLOTS<br><span>2025/2026</span></h3>
+              <a class="btn" href="boutique.html#maillots">ACHETER</a>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <img src="image/shop-gourdes.png" alt="Gourde co-brandée Nganda">
+            <div class="shop-body">
+              <h3>TOUS LES GOURDES<br><span>PARTENARIATS NGANDA</span></h3>
+              <a class="btn" href="boutique.html#accessoires">ACHETER</a>
+            </div>
+          </article>
+
+          <article class="shop-card">
+            <img src="image/shop-accessoires.png" alt="Lifestyle accessoires club">
+            <div class="shop-body">
+              <h3>TOUS LES ACCESSOIRES<br><span>DANS LA BOUTIQUE</span></h3>
+              <a class="btn" href="boutique.html#lifestyle">ACHETER</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    
+    <!-- SECTION PARTENAIRES : affiche une rangée de logos partenaires. HTML : images + mise en page via CSS (images = notion du cours; mise en page flex/grid = hors cours, aide IA Claude/YouTube). -->
+</section>
+
+  </main>
+</body>
+</html>

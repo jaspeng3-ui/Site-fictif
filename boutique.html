@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boutique Officielle FC Zaïrois</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html" aria-current="page">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+
+        <!-- Panier (badge compteur) -->
+        <a class="cart-btn" href="panier.html" aria-label="Panier">
+          <span class="cart-ic" aria-hidden="true"></span>
+          <span class="cart-badge" aria-label="0 article">0</span>
+        </a>
+
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main class="shop-page">
+
+    <!-- HERO -->
+    <section class="shop-hero" aria-label="Bannière boutique">
+      <div class="container shop-hero-inner">
+        <div class="shop-hero-text">
+          <h1 class="shop-h1">Boutique Officielle FC Zaïrois – Maillots et Équipements des Léopards Noirs</h1>
+          <p class="shop-hero-lead">La nouvelle collection est là. Équipez-vous comme un Léopard.</p>
+          <a class="shop-cta" href="#kits">Découvrir le kit domicile</a>
+        </div>
+      </div>
+<img class="shop-hero-fg" src="image/hero-produit.png" alt="Maillot FCZ en avant" loading="lazy">
+      <div class="shop-hero-bg" role="img" aria-label="Mannequin portant le maillot domicile"></div>
+    </section>
+
+    <!-- MINI NAV CATEGORIES -->
+    <section class="shop-tabs">
+      <div class="container shop-tabs-inner">
+        <a class="tab" href="#kits">Maillots</a>
+        <a class="tab" href="#training">Entraînement</a>
+        <a class="tab" href="#accessoires">Accessoires</a>
+      </div>
+    
+    <!-- TABS CATEGORIES : mini-navigation interne (ancres #kits/#training/#accessoires). Notion du cours : liens internes; style en 'pill' = CSS hors cours. -->
+</section>
+
+    <!-- ====== KITS ====== -->
+    <section class="section shop-section" id="kits">
+      <div class="container">
+        <h2 class="shop-h2">Kits de Match Officiels 2025/26</h2>
+
+        <div class="shop-grid">
+          <!-- Produit 1 -->
+          <article class="product-card" id="p-maillot-domicile">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-2025-maillot-domicile-packshot-face.png" alt="Maillot Domicile FCZ 2025/26 (packshot)">
+              <img class="img-hover" src="image/fcz-2025-maillot-domicile-porte-mannequin.png" alt="Maillot Domicile FCZ porté">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Maillot Domicile FCZ — Air Congo</h3>
+              <p class="product-desc">Le “Léopard Bleu”. Rayures noir/bleu, écusson brodé.</p>
+              <div class="product-row">
+                <span class="product-price">85,00 €</span>
+                <span class="product-tag">Officiel</span>
+              </div>
+
+              <div class="size-row" aria-label="Tailles">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span>
+                <span>Livraison 48h</span>
+                <span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produit 2 -->
+          <article class="product-card" id="p-maillot-exterieur">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-2025-maillot-exterieur-packshot-face.png" alt="Maillot Extérieur FCZ 2025/26 (packshot)">
+              <img class="img-hover" src="image/fcz-2025-maillot-exterieur-porte-action.png" alt="Maillot Extérieur FCZ porté">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Maillot Extérieur FCZ — Air Congo</h3>
+              <p class="product-desc">“L’esprit de Saint-Denis partout”. Détails bleu électrique.</p>
+              <div class="product-row">
+                <span class="product-price">85,00 €</span>
+                <span class="product-tag">Nouveau</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produit 3 -->
+          <article class="product-card" id="p-Ensemble-officiel">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-2025-ensemble-packshot.png" alt="Short de match FCZ (packshot)">
+              <img class="img-hover" src="image/fcz-2025-ensemble.png" alt="Short de match FCZ porté">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Ensemble Officiel</h3>
+              <p class="product-desc">Sweat, Bas , logo du club.</p>
+              <div class="product-row">
+                <span class="product-price">90,00 €</span>
+                <span class="product-tag">Match</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    
+    <!-- SECTION MAILLOTS : grille de produits. Le 'hover-swap' (image qui change au survol) est fait en CSS (hors cours, aide IA Claude/YouTube). -->
+</section>
+
+    <!-- ====== TRAINING ====== -->
+    <section class="section shop-section" id="training">
+      <div class="container">
+        <h2 class="shop-h2">Performance &amp; Training (Onyx Sport)</h2>
+
+        <div class="shop-grid">
+          <!-- Produit 4 -->
+          <article class="product-card" id="p-veste-training">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-veste-training-onyx-noir-packshot.png" alt="Veste Onyx Sport (packshot)">
+              <img class="img-hover" src="image/fcz-veste-training-onyx-noir-porte-stade.png" alt="Veste Onyx Sport portée">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Veste de Présentation Onyx Sport</h3>
+              <p class="product-desc">Veste zippée noire technique, écusson FCZ.</p>
+              <div class="product-row">
+                <span class="product-price">70,00 €</span>
+                <span class="product-tag">Training</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+ <!-- Produit Banderole -->
+          <article class="product-card" id="p-Banderole">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-Banderole.png" alt="Banderole">
+              <img class="img-hover" src="image/fcz-Banderole-porte.png" alt="Banderole porté">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Banderole FCZ</h3>
+              <p class="product-desc">Noires, inscription “Paix, Justice, Victoire” en bleu.</p>
+              <div class="product-row">
+                <span class="product-price">8,00 €</span>
+                <span class="product-tag">Tech</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">35-38</span><span class="size">39-42</span><span class="size">43-46</span>
+                </div>
+                
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produit 5 -->
+          <article class="product-card" id="p-Echarpes">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-echarpes-match-noir-packshot.png" alt="Chaussettes techniques (packshot)">
+              <img class="img-hover" src="image/fcz-echarpes-match-noir-porte-pied.png" alt="Chaussettes portées">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Echarpe FCZ</h3>
+              <p class="product-desc">Noires, inscription “Paix, Justice, Victoire” en bleu.</p>
+              <div class="product-row">
+                <span class="product-price">18,00 €</span>
+                <span class="product-tag">Tech</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">35-38</span><span class="size">39-42</span><span class="size">43-46</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    
+    <!-- SECTION ENTRAÎNEMENT : mêmes cartes produits. Bouton <button> = notion HTML de base; panier non fonctionnel sans JS (info). -->
+</section>
+
+    <!-- ====== ACCESSOIRES ====== -->
+    <section class="section shop-section" id="accessoires">
+      <div class="container">
+        <h2 class="shop-h2">Lifestyle &amp; Accessoires du Supporter</h2>
+
+        <div class="shop-grid">
+          <!-- Produit 6 -->
+          <article class="product-card" id="p-sweat">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-sweat-lifestyle-noir-logo-brode-packshot.png" alt="Sweat lifestyle (packshot)">
+              <img class="img-hover" src="image/fcz-sweat-lifestyle-noir-porte-paris-rue.png" alt="Sweat porté en ville">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Sweatshirt “Panther”</h3>
+              <p class="product-desc">Coton premium, écusson brodé sur le cœur.</p>
+              <div class="product-row">
+                <span class="product-price">55,00 €</span>
+                <span class="product-tag">Lifestyle</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Tailles</span>
+                <div class="sizes">
+                  <span class="size">S</span><span class="size">M</span><span class="size">L</span><span class="size">XL</span>
+                </div>
+                <a class="size-help" href="#guide-tailles">Quelle est ma taille ?</a>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produit 7 -->
+          <article class="product-card" id="p-casquette">
+            <div class="product-media hover-swap">
+              <img class="img-main" src="image/fcz-casquette-baseball-noir-packshot.png" alt="Casquette FCZ (packshot)">
+              <img class="img-hover" src="image/fcz-casquette-baseball-noir-porte-tete.png" alt="Casquette portée">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Casquette Officielle FCZ</h3>
+              <p class="product-desc">Broderie 3D bleu, style baseball.</p>
+              <div class="product-row">
+                <span class="product-price">25,00 €</span>
+                <span class="product-tag">Supporter</span>
+              </div>
+
+              <div class="size-row">
+                <span class="size-label">Taille</span>
+                <div class="sizes">
+                  <span class="size">Unique</span>
+                </div>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Produit 8 (1 image) -->
+          <article class="product-card" id="p-gourde">
+            <div class="product-media">
+              <img src="image/fcz-gourde-sport-nganda-bleu.png" alt="Gourde sport Nganda">
+            </div>
+
+            <div class="product-body">
+              <h3 class="product-title">Gourde Sport “Nganda”</h3>
+              <p class="product-desc">Aluminium bleu, logo officiel.</p>
+              <div class="product-row">
+                <span class="product-price">15,00 €</span>
+                <span class="product-tag">Accessoire</span>
+              </div>
+
+              <button class="add-btn" type="button">AJOUTER AU PANIER</button>
+
+              <div class="reassurance">
+                <span>Paiement sécurisé</span><span>Livraison 48h</span><span>Retour 30 jours</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    
+    <!-- SECTION ACCESSOIRES : idem. Les tags/prix sont du contenu; la mise en grille CSS = hors cours. -->
+</section>
+
+    <!-- Guide tailles (ancre) -->
+   <section class="section shop-guide" id="guide-tailles">
+  <div class="container">
+    <h2 class="shop-h2">Guide des tailles</h2>
+
+    <div class="sizeguide">
+      <div class="sizeguide-media">
+        <img src="image/Guide-taille.PNG" alt="Guide des tailles FC Zaïrois" loading="lazy">
+      </div>
+
+      <div class="sizeguide-tablewrap" aria-label="Tableau guide des tailles">
+        <table class="sizeguide-table">
+          <thead>
+            <tr>
+              <th>Taille</th>
+              <th>Tour de poitrine (cm)</th>
+              <th>Tour de taille (cm)</th>
+              <th>Équivalence FR</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>88 – 96</td><td>76 – 82</td><td>44/46</td></tr>
+            <tr><td>M</td><td>96 – 104</td><td>82 – 89</td><td>48/50</td></tr>
+            <tr><td>L</td><td>104 – 112</td><td>89 – 97</td><td>52/54</td></tr>
+            <tr><td>XL</td><td>112 – 124</td><td>97 – 109</td><td>56/58</td></tr>
+          </tbody>
+        </table>
+
+        <p class="sizeguide-note">
+          Conseil : si tu es entre deux tailles, prends la plus grande pour plus de confort.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!-- Bloc SEO -->
+    <section class="section shop-seo">
+      <div class="container">
+        <h2 class="shop-h2">Porter les couleurs de Saint-Denis, sur et en dehors du terrain.</h2>
+        <p class="shop-text">
+          Bienvenue sur la boutique officielle du <strong>FC Zaïrois</strong>. Retrouvez ici toute la gamme performance portée par nos joueurs
+          au <strong>Stade de la Rumba</strong>, conçue en partenariat avec notre équipementier technique <strong>Onyx Sport</strong>.
+          Du maillot domicile iconique aux rayures noires et bleues sponsorisé par <strong>Air Congo</strong>, aux tenues d'entraînement et accessoires lifestyle,
+          chaque produit incarne la fierté des <strong>Léopards Noirs</strong> et notre devise : <strong>Paix, Justice, Victoire</strong>.
+          Supportez le club phare de <strong>Saint-Denis</strong> avec des produits officiels de qualité premium.
+        </p>
+      </div>
+    </section>
+
+    <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Sponsor 1">
+          <img src="image/logo.partenaire2.png" alt="Sponsor 2">
+          <img src="image/logo.partenaire3.png" alt="Sponsor 3">
+          <img src="image/logo.partenaire4.png" alt="Sponsor 4">
+          <img src="image/logo.partenaire5.png" alt="Sponsor 5">
+          <img src="image/logo.partenaire.png" alt="Sponsor">
+        </div>
+      </div>
+    
+    <!-- SECTION PARTENAIRES : affiche une rangée de logos partenaires. HTML : images + mise en page via CSS (images = notion du cours; mise en page flex/grid = hors cours, aide IA Claude/YouTube). -->
+</section>
+
+  </main>
+</body>
+</html>

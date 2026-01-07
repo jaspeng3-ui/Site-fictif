@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Compte — FC Zaïrois</title>
+
+  <!-- SEO (souvent noindex pour un compte) -->
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="description" content="Espace supporter FC Zaïrois : tableau de bord, commandes Onyx Sport, billetterie, statut socio et sécurité." />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta robots noindex/nofollow + description = notions SEO (hors cours). CSS link = notion du cours. -->
+
+
+<body class="bg-texture">
+
+  <!-- HEADER (reprends ton header global si tu veux) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img class="brand-logo" src="image/logo_club.png" alt="Logo FC Zaïrois">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="billetterie.html">Billetterie</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="icon-btn" href="compte.html" aria-label="Compte">
+        <span class="ac-user" aria-hidden="true"></span>
+      </a>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main class="ac">
+    <div class="container ac-top">
+      <!-- H1 -->
+      <h1 class="ac-h1">Mon Espace Léopard – <span class="ac-name">Supporter</span></h1>
+      <p class="ac-welcome">
+        Bienvenue dans la meute, <strong>Supporter</strong> ! Vous êtes membre du FC Zaïrois depuis <strong>2004</strong>.
+        Retrouvez ici vos avantages exclusifs, vos billets pour le <strong>Stade de la Rumba</strong> et le suivi de vos équipements.
+      </p>
+    </div>
+
+    <section class="container ac-shell" aria-label="Espace compte">
+      <!-- SIDEBAR -->
+      <aside class="ac-side" aria-label="Navigation compte">
+        <div class="ac-profile">
+          <img class="ac-avatar" src="image/avatar-profil-supporter.png" alt="Avatar supporter">
+          <div class="ac-profile-txt">
+            <p class="ac-profile-name">Noah Lunsi FCZ</p>
+            <p class="ac-profile-sub">Léopards Noirs • Saint-Denis</p>
+          </div>
+        </div>
+
+        <nav class="ac-menu">
+          <a class="ac-link" href="#dash">Tableau de bord</a>
+          <a class="ac-link" href="#orders">Mes commandes</a>
+          <a class="ac-link" href="#tickets">Ma billetterie</a>
+          <a class="ac-link" href="#profile">Mes informations</a>
+          <a class="ac-link" href="#socio">Ligne Socio</a>
+          <a class="ac-link ac-link--danger" href="index.html">Déconnexion</a>
+        </nav>
+
+        <div class="ac-badges">
+          <div class="ac-pill"><span class="ac-lock" aria-hidden="true"></span> Connexion sécurisée SSL</div>
+          <div class="ac-pill">RGPD • Contrôle des données</div>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <div class="ac-main">
+
+        <!-- H2 : Dashboard -->
+        <section class="ac-block" id="dash">
+          <h2 class="ac-h2">Tableau de bord et Activités Récentes</h2>
+
+          <div class="ac-widgets">
+
+            <!-- Carte socio digitale -->
+            <article class="ac-card ac-card--member">
+              <div class="ac-card-top">
+                <p class="ac-kicker">Carte Socio Digitale</p>
+                <span class="ac-tag">Actif</span>
+              </div>
+
+              <div class="ac-member-card">
+                <img class="ac-member-bg" src="image/background-carte.png" alt="Fond carte socio">
+                <div class="ac-member-overlay"></div>
+
+                <div class="ac-member-front">
+                  <img class="ac-member-logo" src="image/logo_club.png" alt="Logo FCZ">
+                  <div class="ac-member-info">
+                    <p class="ac-member-title">FC Zaïrois — Socio</p>
+                    <p class="ac-member-id">ID : FCZ-10293</p>
+                    <p class="ac-member-since">Membre depuis 2004</p>
+                  </div>
+
+                  <div class="ac-qr" aria-label="QR code">
+                    <div class="ac-qr-box"></div>
+                    <p class="ac-qr-txt">QR Accès</p>
+                  </div>
+                </div>
+              </div>
+
+              <p class="ac-note">Présentez votre QR à l’entrée (tourniquets) pour un accès rapide.</p>
+            </article>
+
+            <!-- Dernier achat -->
+            <article class="ac-card">
+              <div class="ac-card-top">
+                <p class="ac-kicker">Dernier achat</p>
+                <span class="ac-tag ac-tag--blue">Suivi</span>
+              </div>
+
+              <div class="ac-row">
+                <div class="ac-ico">
+                  <img src="image/fcz-veste-training-onyx-noir-porte-stade.png" alt="Icône commande" />
+                </div>
+                <div class="ac-row-txt">
+                  <p class="ac-strong">Ensemble Training Onyx — Noir</p>
+                  <p class="ac-muted">Commande #FCZ-78421 • Statut : <strong>Expédiée</strong></p>
+                </div>
+              </div>
+
+              <div class="ac-progress" aria-label="Progression livraison">
+                <span class="ac-step done">Préparation</span>
+                <span class="ac-step done">Expédition</span>
+                <span class="ac-step">Livraison</span>
+              </div>
+
+              <a class="ac-mini" href="#orders">Voir mes commandes</a>
+            </article>
+
+            <!-- Prochain match -->
+            <article class="ac-card ac-card--match">
+              <div class="ac-card-top">
+                <p class="ac-kicker">Prochain match à domicile</p>
+                <span class="ac-tag ac-tag--gold">Choc</span>
+              </div>
+
+              <div class="ac-match">
+                <p class="ac-strong">FCZ vs Red Star ⭐⭐</p>
+                <p class="ac-muted">Stade de la Rumba • Ven 29 Mar • 19h30</p>
+
+                <!-- Sans JS : compteur statique (UI) -->
+                <div class="ac-countdown" aria-label="Compte à rebours (statique)">
+                  <div class="ac-cd"><span>12</span><small>Jours</small></div>
+                  <div class="ac-cd"><span>04</span><small>Heures</small></div>
+                  <div class="ac-cd"><span>18</span><small>Min</small></div>
+                </div>
+
+                <a class="ac-mini" href="#tickets">Voir mes billets</a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="ac-banner">
+            <img src="image/background-carte.png" alt="Bannière statut membre">
+            <div class="ac-banner-overlay"></div>
+            <div class="ac-banner-txt">
+              <p class="ac-banner-title">Fidélité Léopard</p>
+              <p class="ac-banner-sub">
+                Plus que <strong>2 matchs</strong> au Stade de la Rumba pour débloquer votre réduction exclusive sur le prochain <strong>Maillot Third</strong> !
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- H2 : Commandes -->
+        <section class="ac-block" id="orders">
+          <h2 class="ac-h2">Mes Commandes Boutique (Onyx Sport)</h2>
+          <p class="ac-muted2">Retrouvez vos équipements officiels Air Congo et Onyx Sport.</p>
+
+          <div class="ac-tablewrap" role="region" aria-label="Historique des commandes">
+            <table class="ac-table">
+              <thead>
+                <tr>
+                  <th>N° Commande</th>
+                  <th>Date</th>
+                  <th>Statut</th>
+                  <th>Montant</th>
+                  <th>Détail</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#FCZ-78421</td>
+                  <td>02 Jan</td>
+                  <td><span class="ac-status ship">Expédiée</span></td>
+                  <td>59€</td>
+                  <td><a class="ac-link-mini" href="boutique.html">Voir</a></td>
+                </tr>
+                <tr>
+                  <td>#FCZ-77008</td>
+                  <td>18 Déc</td>
+                  <td><span class="ac-status prep">En préparation</span></td>
+                  <td>79€</td>
+                  <td><a class="ac-link-mini" href="boutique.html">Voir</a></td>
+                </tr>
+                <tr>
+                  <td>#FCZ-76110</td>
+                  <td>03 Déc</td>
+                  <td><span class="ac-status ok">Livrée</span></td>
+                  <td>20€</td>
+                  <td><a class="ac-link-mini" href="boutique.html">Voir</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- H2 : Billets -->
+        <section class="ac-block" id="tickets">
+          <h2 class="ac-h2">Mes Billets & Accès Stade de la Rumba</h2>
+          <p class="ac-muted2">Vos accès pour le prochain match sont prêts. Téléchargez votre e-billet.</p>
+
+          <div class="ac-ticket">
+            <div class="ac-ticket-left">
+              <p class="ac-strong">FCZ vs Red Star ⭐⭐</p>
+              <p class="ac-muted">National 1 • J28 • Ven 29 Mar • 19h30</p>
+              <p class="ac-muted">Zone : Tribune Latérale Ouest • Rang : 12 • Place : 08</p>
+              <p class="ac-muted">Nom sur billet : Supporter FCZ</p>
+            </div>
+
+            <div class="ac-ticket-actions">
+              <a class="ac-btn" href="#" aria-disabled="true">TÉLÉCHARGER LE BILLET PDF</a>
+              <a class="ac-btn ac-btn-ghost" href="#" aria-disabled="true">AJOUTER À APPLE/GOOGLE WALLET</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- H2 : Socio -->
+        <section class="ac-block" id="socio">
+          <h2 class="ac-h2">Mon Statut de Socio & Avantages</h2>
+
+          <div class="ac-socio">
+            <div class="ac-socio-card">
+              <p class="ac-kicker">Statut</p>
+              <p class="ac-strong">Socio — Niveau “Noir Élite”</p>
+              <p class="ac-muted">Accès prioritaire : oui (PIN requis)</p>
+
+              <div class="ac-perks">
+                <div class="ac-perk">✓ Priorité billetterie</div>
+                <div class="ac-perk">✓ Offres Onyx Sport</div>
+                <div class="ac-perk">✓ Accès événements privés</div>
+              </div>
+            </div>
+
+            <div class="ac-socio-card">
+              <p class="ac-kicker">Accès prioritaire</p>
+              <p class="ac-muted">Votre code PIN est nécessaire pour l’assistance et l’accès prioritaire.</p>
+
+              <label class="ac-label" for="pin">Code PIN (UI)</label>
+              <input class="ac-input" id="pin" type="password" placeholder="••••" />
+
+              <p class="ac-subnote">Stockage réel et vérification : à brancher côté serveur.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- H2 : Infos perso -->
+        <section class="ac-block" id="profile">
+          <h2 class="ac-h2">Mes Informations</h2>
+
+          <form class="ac-form" action="#" method="post">
+            <div class="ac-formgrid">
+              <div>
+                <label class="ac-label" for="fn">Prénom</label>
+                <input class="ac-input" id="fn" name="firstname" type="text" placeholder="Supporter">
+              </div>
+              <div>
+                <label class="ac-label" for="ln">Nom</label>
+                <input class="ac-input" id="ln" name="lastname" type="text" placeholder="FCZ">
+              </div>
+              <div>
+                <label class="ac-label" for="em">Email</label>
+                <input class="ac-input" id="em" name="email" type="email" placeholder="supporter@mail.com">
+              </div>
+              <div>
+                <label class="ac-label" for="ph">Téléphone</label>
+                <input class="ac-input" id="ph" name="phone" type="tel" placeholder="+33 …">
+              </div>
+
+              <div class="ac-span2">
+                <label class="ac-label" for="ad">Adresse de livraison</label>
+                <input class="ac-input" id="ad" name="address" type="text" placeholder="Saint-Denis, 93200">
+              </div>
+            </div>
+
+            <div class="ac-formactions">
+              <button class="ac-btn" type="submit">ENREGISTRER</button>
+              <a class="ac-btn ac-btn-ghost" href="contact.html">BESOIN D’AIDE</a>
+            </div>
+          </form>
+        </section>
+
+        <!-- H2 : Sécurité -->
+        <section class="ac-block" id="security">
+          <h2 class="ac-h2">Paramètres du Compte et Sécurité</h2>
+
+          <div class="ac-security">
+            <div class="ac-sec-card">
+              <p class="ac-strong">Authentification à deux facteurs (2FA)</p>
+              <p class="ac-muted">Activez la double vérification pour protéger votre compte.</p>
+              <a class="ac-mini" href="#" aria-disabled="true">Activer 2FA (UI)</a>
+            </div>
+
+            <div class="ac-sec-card">
+              <p class="ac-strong">RGPD — Mes données</p>
+              <p class="ac-muted">Téléchargez vos données ou supprimez votre compte.</p>
+              <div class="ac-sec-actions">
+                <a class="ac-btn ac-btn-ghost" href="#" aria-disabled="true">Télécharger mes données</a>
+                <a class="ac-btn ac-btn-danger" href="#" aria-disabled="true">Supprimer mon compte</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="ac-ssl">
+            <span class="ac-lock" aria-hidden="true"></span>
+            <p><strong>Connexion sécurisée SSL</strong> — Vos échanges sont chiffrés.</p>
+          </div>
+        </section>
+
+      </div>
+    
+    <!-- PAGE COMPTE : layout en 2 colonnes (sidebar + contenu) en CSS grid + cartes. Hors cours pour CSS grid/variables; contenu HTML (titres, listes, liens) = notions de base. -->
+</section>
+
+   <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+</body>
+</html>

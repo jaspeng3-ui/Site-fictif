@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Billetterie Officielle FC Zaïrois</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<!-- HEAD : meta charset = encodage UTF‑8 (évite les caractères bizarres) — notion de base; meta viewport = adaptation mobile (hors cours); title = titre de l’onglet — notion de base; link rel=stylesheet = relie styles.css — notion du cours (à maîtriser). (Aide possible : IA Claude / vidéo YouTube pour 'viewport'). -->
+
+
+<body class="bg-texture">
+  <!-- Header commun -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html" aria-current="page">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+
+        <!-- Panier billetterie (visuel) -->
+        <a class="cart-btn" href="panier.html" aria-label="Panier billetterie">
+          <span class="cart-ic" aria-hidden="true"></span>
+          <span class="cart-badge" aria-label="0 billet">0</span>
+        </a>
+
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  
+    <!-- HEADER : en-tête commun avec logo + navigation. Le menu burger utilise un <input type='checkbox'> + <label> pour ouvrir/fermer en CSS (technique 'checkbox hack' : hors cours, aide IA Claude / YouTube). Les attributs aria-* améliorent l’accessibilité (hors cours). -->
+</header>
+
+  <main class="ticket-page">
+    <span id="close" class="sr-only" aria-hidden="true"></span>
+
+    <!-- HERO -->
+    <section class="ticket-hero" aria-label="Billetterie officielle">
+      <div class="container ticket-hero-inner">
+        <h1 class="ticket-h1">Billetterie Officielle FC Zaïrois : Vos places pour le Stade de la Rumba</h1>
+        <p class="ticket-lead">Réservez vos places en quelques clics. E-billet immédiat, paiement sécurisé, vente officielle FCZ.</p>
+      </div>
+      <div class="ticket-hero-bg" role="img" aria-label="Stade de nuit"></div>
+    
+    <!-- HERO BILLETTERIE : titre + texte sur un fond image géré en CSS (background-image). C’est hors cours côté CSS (aide IA Claude/YouTube). -->
+</section>
+
+    <!-- BARRE MOIS (sticky) -->
+    <section class="ticket-monthbar" aria-label="Filtre par mois">
+      <div class="container monthbar-inner">
+        <a class="month-pill" href="#mois-mars">Mars</a>
+        <a class="month-pill" href="#mois-avril">Avril</a>
+        <a class="month-pill" href="#mois-mai">Mai</a>
+
+        <span class="month-sep"></span>
+
+        <a class="month-help" href="#info-dom">ℹ️ Info</a>
+      </div>
+    
+    <!-- BARRE MOIS (sticky) : liens vers ancres (#mois-mars, etc). Ancres = notion du cours; sticky + style = CSS hors cours. -->
+</section>
+
+    <!-- DISCLAIMER -->
+    <section class="ticket-disclaimer" id="info-dom">
+      <div class="container">
+        <div class="info-banner">
+          <strong>Note importante :</strong>
+          Le module de <strong>sélection de votre siège sur plan</strong> est disponible uniquement pour les <strong>matchs à domicile</strong> au Stade de la Rumba.
+          Pour les matchs à l’extérieur, se référer aux informations de déplacement.
+        </div>
+      </div>
+    
+    <!-- DISCLAIMER : bannière d’information. Balises <strong> = notion du cours; style bannière = CSS hors cours. -->
+</section>
+
+    <!-- ====== MATCHS (cartes) ====== -->
+   <section class="section ticket-section" id="mois-mars">
+  <div class="container">
+    <h2 class="ticket-h2">Calendrier des matchs — Mars</h2>
+
+    <div class="ticket-grid">
+
+      <!-- J23 EXT -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="image/logo-cholet.png" alt="SO Cholet">
+            <span>SO Cholet</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J23</span>
+            <span>🚌 Extérieur</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 23 Fév</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">20h00</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade (extérieur)</span></div>
+          </div>
+
+          <p class="match-note"><strong>Match piège</strong> chez un relégable qui joue sa survie.</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J24 DOM -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="image/logo-niort.png" alt="Chamois Niortais">
+            <span>Niort</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J24</span>
+            <span>🏠 Domicile</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 01 Mar</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+
+          <p class="match-note"><strong>Revanche.</strong> (Défaite 0-1 à l’aller).</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket" href="#plan-j24">Réserver</a>
+            <a class="btn-ticket ghost" href="#details-j24">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J25 EXT (⭐) -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="image/logo-dijon.png" alt="Dijon FCO">
+            <span>Dijon ⭐</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J25</span>
+            <span>🚌 Extérieur</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 08 Mar</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade (extérieur)</span></div>
+          </div>
+
+          <p class="match-note"><strong>Choc.</strong> Le 4ème du championnat. Un tournant.</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J26 DOM -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="https://assets-fr.imgfoot.com/media/cache/60x60/mgcb-6613fff997681.png" alt="Marignane GCB">
+            <span>Marignane</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J26</span>
+            <span>🏠 Domicile</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 15 Mar</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+
+          <p class="match-note"><strong>Victoire impérative</strong> à domicile.</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket" href="#plan-j26">Réserver</a>
+            <a class="btn-ticket ghost" href="#details-j26">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J27 EXT -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="https://th.bing.com/th/id/R.dd15914938dfdaab2dcbcde1b8fff693?rik=3cURH9Ze87Bmug&pid=ImgRaw&r=0" alt="SAS Épinal">
+            <span>SAS Épinal</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J27</span>
+            <span>🚌 Extérieur</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 22 Mar</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade (extérieur)</span></div>
+          </div>
+
+          <p class="match-note"><strong>Attention au relâchement</strong> avant le “Big Match”.</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J28 DOM (⭐⭐) -->
+      <article class="match-card match-featured">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="image/logo-redstar.png" alt="Red Star FC">
+            <span>RED STAR ⭐⭐</span>
+          </div>
+        </div>
+
+        <div class="match-body">
+          <div class="match-meta">
+            <span>National 1 • J28</span>
+            <span>🏠 Domicile</span>
+          </div>
+
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 29 Mar</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+
+          <p class="match-note"><strong>LA FINALE DU CHAMPIONNAT.</strong> Le 1er contre le 2ème au Stade de la Rumba.</p>
+
+          <div class="match-actions">
+            <a class="btn-ticket gold" href="#plan-j28">RÉSERVER LE CHOC</a>
+            <a class="btn-ticket ghost" href="#details-j28">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+    <!-- MATCHS MARS : cartes de match. <article> est une balise sémantique (hors cours). Liens 'Réserver' vers lightbox (#plan-j24) = notion d’ancres du cours; lightbox CSS-only = hors cours (aide IA Claude/YouTube). -->
+</section>
+
+
+    <!-- Avril -->
+   <section class="section ticket-section" id="mois-avril">
+  <div class="container">
+    <h2 class="ticket-h2">Calendrier des matchs — Avril</h2>
+
+    <div class="ticket-grid">
+
+      <!-- J29 EXT -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side">
+            <img src="image/logo-fcz.png" alt="FC Zaïrois">
+            <span>FC Zaïrois</span>
+          </div>
+          <span class="vs">VS</span>
+          <div class="club-side">
+            <img src="image/logo-orleans.png" alt="US Orléans">
+            <span>US Orléans</span>
+          </div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J29</span><span>🚌 Extérieur</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 05 Avr</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade (extérieur)</span></div>
+          </div>
+          <p class="match-note">Déplacement chez une équipe <strong>solide défensivement</strong>.</p>
+          <div class="match-actions"><a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a></div>
+        </div>
+      </article>
+
+      <!-- J30 DOM -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side"><img src="image/logo-fcz.png" alt="FC Zaïrois"><span>FC Zaïrois</span></div>
+          <span class="vs">VS</span>
+          <div class="club-side"><img src="https://i.pinimg.com/originals/4c/d1/02/4cd102fe028fbc4290e3eb871603c7cd.png" alt="FC Rouen"><span>FC Rouen</span></div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J30</span><span>🏠 Domicile</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 12 Avr</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+          <p class="match-note">Un historique club normand, <strong>match physique</strong>.</p>
+          <div class="match-actions">
+            <a class="btn-ticket" href="#plan-j30">Réserver</a>
+            <a class="btn-ticket ghost" href="#details-j30">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- J31 EXT -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side"><img src="image/logo-fcz.png" alt="FC Zaïrois"><span>FC Zaïrois</span></div>
+          <span class="vs">VS</span>
+          <div class="club-side"><img src="image/logo-lemans.png" alt="Le Mans FC"><span>Le Mans</span></div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J31</span><span>🚌 Extérieur</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 19 Avr</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">MMArena (ext.)</span></div>
+          </div>
+          <p class="match-note">Jouer au <strong>MMArena</strong> est toujours difficile.</p>
+          <div class="match-actions"><a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a></div>
+        </div>
+      </article>
+
+      <!-- J32 DOM -->
+      <article class="match-card">
+        <div class="match-head">
+          <div class="club-side"><img src="image/logo-fcz.png" alt="FC Zaïrois"><span>FC Zaïrois</span></div>
+          <span class="vs">VS</span>
+          <div class="club-side"><img src="https://fcmartigues.com/wp-content/uploads/2021/08/cropped-LOGO-CENTENAIRE.png" alt="FC Martigues"><span>Martigues</span></div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J32</span><span>🏠 Domicile</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 26 Avr</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+          <p class="match-note">Dernier match à domicile de la phase régulière ?</p>
+          <div class="match-actions">
+            <a class="btn-ticket" href="#plan-j32">Réserver</a>
+            <a class="btn-ticket ghost" href="#details-j32">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+    <!-- MATCHS AVRIL : même structure. Les badges (🏠/🚌) sont du texte; mise en page grid/flex en CSS = hors cours. -->
+</section>
+
+
+    <!-- Mai -->
+    <section class="section ticket-section" id="mois-mai">
+  <div class="container">
+    <h2 class="ticket-h2">Calendrier des matchs — Mai</h2>
+
+    <div class="ticket-grid">
+
+      <!-- J33 EXT (⭐) -->
+      <article class="match-card match-featured">
+        <div class="match-head">
+          <div class="club-side"><img src="image/logo-fcz.png" alt="FC Zaïrois"><span>FC Zaïrois</span></div>
+          <span class="vs">VS</span>
+          <div class="club-side"><img src="https://www.baton-bourbotte.com/wp-content/uploads/2017/05/FC_SOCHAUX-1024x1024.png" alt="FC Sochaux"><span>Sochaux ⭐</span></div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J33</span><span>🚌 Extérieur</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 03 Mai</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Bonal (ext.)</span></div>
+          </div>
+          <p class="match-note"><strong>Choc.</strong> Déplacement à Bonal pour l’avant-dernière journée.</p>
+          <div class="match-actions"><a class="btn-ticket ghost" href="#ext-info">Infos déplacement</a></div>
+        </div>
+      </article>
+
+      <!-- J34 DOM -->
+      <article class="match-card match-featured">
+        <div class="match-head">
+          <div class="club-side"><img src="image/logo-fcz.png" alt="FC Zaïrois"><span>FC Zaïrois</span></div>
+          <span class="vs">VS</span>
+          <div class="club-side"><img src="image/logo-versailles.png" alt="FC Versailles"><span>Versailles</span></div>
+        </div>
+        <div class="match-body">
+          <div class="match-meta"><span>National 1 • J34</span><span>🏠 Domicile</span></div>
+          <div class="match-info">
+            <div class="mi"><span class="mi-k">Date</span><span class="mi-v">Ven 17 Mai</span></div>
+            <div class="mi"><span class="mi-k">Heure</span><span class="mi-v">19h30</span></div>
+            <div class="mi"><span class="mi-k">Lieu</span><span class="mi-v">Stade de la Rumba</span></div>
+          </div>
+          <p class="match-note"><strong>Le Final.</strong> Fête de la montée ou barrage ?</p>
+          <div class="match-actions">
+            <a class="btn-ticket gold" href="#plan-j34">RÉSERVER LE FINAL</a>
+            <a class="btn-ticket ghost" href="#details-j34">Plus d’info</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+
+    <!-- MATCHS MAI : idem. Les boutons .ghost etc = CSS hors cours. -->
+</section>
+
+
+    <!-- REASSURANCE -->
+    <section class="section ticket-reassurance">
+      <div class="container">
+        <h2 class="ticket-h2">Pourquoi acheter vos billets sur le site officiel ?</h2>
+
+        <div class="reassure-grid">
+          <div class="reassure-card">
+            <h3>Vente officielle FCZ</h3>
+            <p>Places garanties, prix officiels, accès direct au plan du Stade de la Rumba (domicile).</p>
+          </div>
+          <div class="reassure-card">
+            <h3>Paiement sécurisé</h3>
+            <p>Transactions sécurisées et confirmation immédiate.</p>
+          </div>
+          <div class="reassure-card">
+            <h3>E-billet immédiat</h3>
+            <p>Billet électronique à présenter sur mobile (QR code).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================== MODALES CSS : PLANS MATCHS ================== -->
+
+    <!-- Template plan : utilise une image du plan du stade -->
+    <div class="lightbox" id="plan-j24">
+      <a class="lightbox-overlay" href="#close" aria-label="Fermer"></a>
+      <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head">
+          <h3>FCZ vs Niort — Choix sur plan (Domicile)</h3>
+          <p>Choisissez une zone : Ouest / Est / Nord / Sud / VIP.</p>
+        </div>
+
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest" aria-label="Tribune d'honneur (Ouest)"></a>
+            <a class="zone z-est" href="#zone-est" aria-label="Latérale Est"></a>
+            <a class="zone z-nord" href="#zone-nord" aria-label="Virage Nord"></a>
+            <a class="zone z-sud" href="#zone-sud" aria-label="Virage Sud"></a>
+            <a class="zone z-vip" href="#zone-vip" aria-label="VIP Gold"></a>
+          </div>
+
+          <aside class="price-panel">
+            <h4>Price list</h4>
+            <div class="price-item"><span>Tribune d'Honneur (Ouest)</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Latérale Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Virage Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Virage Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP Gold</span><strong>250€</strong></div>
+
+            <a class="btn-ticket full" href="panier.html">Valider mon panier</a>
+            <p class="panel-note">Emplacement VIP pour les partenaires ou personnes abonnées (Consommation offert).</p>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tu peux dupliquer le même plan pour J26/J28/J30/J32/J34 -->
+    <div class="lightbox" id="plan-j26"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head"><h3>FCZ vs Marignane — Choix sur plan (Domicile)</h3><p>Choisissez une zone.</p></div>
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest"></a>
+            <a class="zone z-est" href="#zone-est"></a>
+            <a class="zone z-nord" href="#zone-nord"></a>
+            <a class="zone z-sud" href="#zone-sud"></a>
+            <a class="zone z-vip" href="#zone-vip"></a>
+          </div>
+          <aside class="price-panel">
+            <h4>Price list</h4>
+            <div class="price-item"><span>Ouest</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP</span><strong>250€</strong></div>
+            <a class="btn-ticket full" href="panier.html">Valider mon panier</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="plan-j28"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head"><h3>FCZ vs Red Star — LA FINALE DU CHAMPIONNAT</h3><p>Choisissez votre zone.</p></div>
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest"></a>
+            <a class="zone z-est" href="#zone-est"></a>
+            <a class="zone z-nord" href="#zone-nord"></a>
+            <a class="zone z-sud" href="#zone-sud"></a>
+            <a class="zone z-vip" href="#zone-vip"></a>
+          </div>
+          <aside class="price-panel">
+            <h4>VIP GOLD tickets</h4>
+            <div class="price-item"><span>Ouest</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP Gold</span><strong>250€</strong></div>
+            <a class="btn-ticket full gold" href="panier.html">Valider mon panier</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="plan-j30"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head"><h3>FCZ vs Rouen — Choix sur plan</h3><p>Choisissez une zone.</p></div>
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest"></a>
+            <a class="zone z-est" href="#zone-est"></a>
+            <a class="zone z-nord" href="#zone-nord"></a>
+            <a class="zone z-sud" href="#zone-sud"></a>
+            <a class="zone z-vip" href="#zone-vip"></a>
+          </div>
+          <aside class="price-panel">
+            <h4>Price list</h4>
+            <div class="price-item"><span>Ouest</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP</span><strong>250€</strong></div>
+            <a class="btn-ticket full" href="panier.html">Valider mon panier</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="plan-j32"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head"><h3>FCZ vs Martigues — Choix sur plan</h3><p>Choisissez une zone.</p></div>
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest"></a>
+            <a class="zone z-est" href="#zone-est"></a>
+            <a class="zone z-nord" href="#zone-nord"></a>
+            <a class="zone z-sud" href="#zone-sud"></a>
+            <a class="zone z-vip" href="#zone-vip"></a>
+          </div>
+          <aside class="price-panel">
+            <h4>Price list</h4>
+            <div class="price-item"><span>Ouest</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP</span><strong>250€</strong></div>
+            <a class="btn-ticket full" href="panier.html">Valider mon panier</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="lightbox" id="plan-j34"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content ticket-modal">
+        <div class="ticket-modal-head"><h3>FCZ vs Versailles — LE FINAL</h3><p>Choisissez votre zone.</p></div>
+        <div class="plan-wrap">
+          <div class="plan-map" style="--map:url('image/plan-stade-rumba-zones-prix.jpg');">
+            <a class="zone z-ouest" href="#zone-ouest"></a>
+            <a class="zone z-est" href="#zone-est"></a>
+            <a class="zone z-nord" href="#zone-nord"></a>
+            <a class="zone z-sud" href="#zone-sud"></a>
+            <a class="zone z-vip" href="#zone-vip"></a>
+          </div>
+          <aside class="price-panel">
+            <h4>Price list</h4>
+            <div class="price-item"><span>Ouest</span><strong>65€ – 120€</strong></div>
+            <div class="price-item"><span>Est</span><strong>45€ – 85€</strong></div>
+            <div class="price-item"><span>Sud</span><strong>15€ – 30€</strong></div>
+            <div class="price-item"><span>Nord</span><strong>15€ – 30€</strong></div>
+            <div class="price-item vip"><span>VIP</span><strong>250€</strong></div>
+            <a class="btn-ticket full gold" href="panier.html">Valider mon panier</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================== MODALES CSS : ZONES (prix) ================== -->
+    <div class="lightbox" id="zone-ouest"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content zone-pop">
+        <h3>Tribune d'Honneur (Latérale Ouest)</h3>
+        <p class="zone-price">65€ – 120€</p>
+        <p>Gamme Premium : meilleure visibilité, accès rapide, ambiance “tribune centrale”.</p>
+        <a class="btn-ticket full" href="panier.html">Ajouter (visuel)</a>
+      </div>
+    </div>
+
+    <div class="lightbox" id="zone-est"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content zone-pop">
+        <h3>Tribune Latérale Est</h3>
+        <p class="zone-price">45€ – 85€</p>
+        <p>Gamme Standard : excellent rapport prix / visibilité.</p>
+        <a class="btn-ticket full" href="panier.html">Ajouter (visuel)</a>
+      </div>
+    </div>
+
+    <div class="lightbox" id="zone-sud"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content zone-pop">
+        <h3>Virage Sud (Fondo Sur)</h3>
+        <p class="zone-price">15€ – 30€</p>
+        <p>Gamme Supporters : tambours, chants, ambiance chaude.</p>
+        <a class="btn-ticket full" href="panier.html">Ajouter (visuel)</a>
+      </div>
+    </div>
+
+    <div class="lightbox" id="zone-nord"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content zone-pop">
+        <h3>Virage Nord</h3>
+        <p class="zone-price">15€ – 30€</p>
+        <p>Gamme Famille : zone calme, idéale avec enfants.</p>
+        <a class="btn-ticket full" href="panier.html">Ajouter (visuel)</a>
+      </div>
+    </div>
+
+    <div class="lightbox" id="zone-vip"><a class="lightbox-overlay" href="#close"></a><a class="lightbox-close" href="#close">✕</a>
+      <div class="lightbox-content zone-pop">
+        <h3>VIP GOLD</h3>
+        <p class="zone-price">250€</p>
+        <p>Expérience premium : salon VIP, accès prioritaire, meilleurs sièges.</p>
+        <a class="btn-ticket full gold" href="panier.html">Ajouter (visuel)</a>
+      </div>
+    </div>
+<div class="lightbox" id="ext-info">
+  <a class="lightbox-overlay" href="#close" aria-label="Fermer"></a>
+  <a class="lightbox-close" href="#close" aria-label="Fermer">✕</a>
+
+  <div class="lightbox-content zone-pop">
+    <h3>Match à l’extérieur</h3>
+    <p class="zone-price">Billetterie non disponible</p>
+    <p>
+      Les matchs à l’extérieur ne proposent pas de sélection sur plan sur le site du FCZ.
+      Consulte les informations de déplacement (club / supporters) ou la billetterie du club recevant.
+    </p>
+    <a class="btn-ticket full" href="contact.html">Contacter le club</a>
+  </div>
+</div>
+
+  </main>
+</body>
+</html>

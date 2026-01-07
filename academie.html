@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FC Zaïrois — Académie</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<!--
+FIN DU <head> (NOTION DU COURS)
+- <meta charset="utf-8"> : définit l'encodage des caractères (accent, symboles...).
+- <meta name="viewport" ...> : adapte l'affichage sur mobile (responsive basique).
+- <title> : titre de l'onglet du navigateur.
+- <link rel="stylesheet" ...> : relie la page au fichier CSS (styles.css).
+-->
+
+<body class="bg-texture">
+  <!-- HEADER (identique à tes autres pages) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+      <label class="burger" for="nav-toggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <a class="brand" href="index.html" aria-label="Accueil">
+        <img src="image/logo_club.png" alt="Logo FC Zaïrois" class="brand-logo">
+      </a>
+
+      <nav class="nav">
+        <a href="club.html">Club</a>
+        <a href="effectifs.html">Effectifs</a>
+        <a href="academie.html" aria-current="page">Académie</a>
+        <a href="saison.html">Saison</a>
+        <a href="actualites.html">Actualités</a>
+        <a href="boutique.html">Boutique</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-link" href="billetterie.html">Billetterie</a>
+        <a class="header-link" href="contact.html">Contact</a>
+        <a class="icon-btn" href="compte.html" aria-label="Compte">
+          <span class="icon-user" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+<!--
+FIN DU HEADER (MÉLANGE COURS + HORS COURS)
+- Notions du cours : liens (<a>), image (<img>), structure de page (header/nav).
+- Hors cours : "menu burger" piloté par un <input type="checkbox"> (#nav-toggle) + CSS.
+  ➜ Le principe : quand la case est cochée, le CSS affiche/masque le menu.
+  ➜ Aide : généré/structuré avec IA (Claude) ou tutoriel YouTube "CSS checkbox hack burger menu".
+- Hors cours (accessibilité) : aria-label / aria-current / aria-hidden.
+  ➜ Sert à aider les lecteurs d'écran et la navigation clavier.
+-->
+
+  <!-- RADIOS filtre (CSS only) -->
+  <input class="sr-only" type="radio" name="academy-filter" id="a-all" checked>
+  <input class="sr-only" type="radio" name="academy-filter" id="a-men">
+  <input class="sr-only" type="radio" name="academy-filter" id="a-women">
+
+<!--
+FIN DES RADIOS DE FILTRE (HORS COURS — AIDE IA (Claude) / VIDÉO YOUTUBE)
+- Ces <input type="radio"> sont invisibles (classe sr-only) mais servent d'"état".
+- Les <label for="a-men"> etc. (dans la toolbar) permettent de sélectionner un filtre sans JavaScript.
+- Le CSS utilise ensuite :
+  #a-men:checked ~ ... { ... }
+  pour afficher/masquer les blocs .academy-men / .academy-women.
+-->
+  <!-- TOOLBAR -->
+  <div class="container academy-toolbar">
+    <details class="sort-menu">
+      <summary class="sort-btn" aria-label="Filtrer académie">
+        <svg class="sort-ic" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5h18M6 12h12M10 19h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="sort-text">Filtrer</span>
+      </summary>
+
+      <div class="sort-panel">
+        <div class="sort-block">
+          <div class="sort-title">Afficher</div>
+          <label class="sort-opt" for="a-all">Tous</label>
+          <label class="sort-opt" for="a-men">Pôle masculin</label>
+          <label class="sort-opt" for="a-women">Pôle féminin</label>
+        </div>
+      </div>
+    </details>
+  </div>
+
+<!--
+FIN DE LA TOOLBAR (HORS COURS — AIDE IA (Claude) / VIDÉO YOUTUBE)
+- <details> / <summary> crée un menu déroulant natif (on clique, ça s'ouvre/se ferme).
+- C'est pratique sans JavaScript, mais ce n'est pas toujours vu dans les bases HTML.
+- Le SVG à l'intérieur sert d'icône (traitée par le CSS via "currentColor").
+-->
+
+  <main class="academy-page">
+
+    <!-- ====================== PÔLE MASCULIN ====================== -->
+    <section class="section academy-block academy-men">
+      <div class="container">
+        <div class="academy-head">
+          <div>
+            <h1 class="page-title">ACADÉMIE</h1>
+            <p class="page-sub">Pôle masculin</p>
+          </div>
+        </div>
+
+        <h2 class="academy-title">SENIOR</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Équipe</th>
+                <th>Niveau / Championnat</th>
+                <th>Coach</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Seniors A</td>
+                <td>Équipe Fanion</td>
+                <td><strong>National 1 (FFF)</strong></td>
+                <td>A. Mbemba</td>
+              </tr>
+              <tr>
+                <td>Seniors B</td>
+                <td>Réserve</td>
+                <td><strong>Régional 1 (Ligue)</strong></td>
+                <td>H. Renard</td>
+              </tr>
+              <tr>
+                <td>Seniors C</td>
+                <td>Espoirs</td>
+                <td>Départemental 2 (District)</td>
+                <td>P. Nguema</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="academy-title">ACADÉMIE “LUMUMBA”</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Équipe</th>
+                <th>Niveau / Championnat</th>
+                <th>Coach</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>U19</td>
+                <td>Équipe A</td>
+                <td>Championnat National U19</td>
+                <td>Jean-Paul Kalala<br>Marc Lefebvre<br>Samuel M’Penza</td>
+              </tr>
+              <tr>
+                <td>U19</td>
+                <td>Équipe B</td>
+                <td>Régional 2</td>
+                <td>Didier Ngoy<br>Thomas Girard<br>Guy Bakambu</td>
+              </tr>
+
+              <tr>
+                <td>U17</td>
+                <td>Équipe A</td>
+                <td>Championnat National U17</td>
+                <td>Fabrice Ondama<br>Luc Desmond<br>Eric Kamba</td>
+              </tr>
+              <tr>
+                <td>U17</td>
+                <td>Équipe B</td>
+                <td>Régional 1</td>
+                <td>Serge Mukendi<br>Antoine Roux<br>David Boli</td>
+              </tr>
+              <tr>
+                <td>U17</td>
+                <td>Équipe C</td>
+                <td>Régional 2</td>
+                <td>Christopher Oualembo<br>Pierre Durand<br>Junior Ilunga</td>
+              </tr>
+
+              <tr>
+                <td>U16</td>
+                <td>Équipe A</td>
+                <td>Régional 1</td>
+                <td>Guy Lusadisu<br>Nicolas Mercier<br>Blaise Matondo</td>
+              </tr>
+              <tr>
+                <td>U16</td>
+                <td>Équipe B</td>
+                <td>Régional 2</td>
+                <td>Michel Tshimanga<br>Julien Leroy<br>Patrick Mbuyi</td>
+              </tr>
+              <tr>
+                <td>U16</td>
+                <td>Équipe C</td>
+                <td>Départemental 1</td>
+                <td>Cédric Malanda<br>Olivier Simon<br>Yanis Diop</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="academy-title">PRÉ-FORMATION</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Équipe</th>
+                <th>Niveau / Championnat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>U15</td><td>Équipe A</td><td>Régional 1</td></tr>
+              <tr><td>U15</td><td>Équipe B</td><td>Départemental 1</td></tr>
+              <tr><td>U15</td><td>Équipe C</td><td>Départemental 3</td></tr>
+
+              <tr><td>U14</td><td>Équipe A</td><td>Régional 1</td></tr>
+              <tr><td>U14</td><td>Équipe B</td><td>Départemental 1</td></tr>
+              <tr><td>U14</td><td>Équipe C</td><td>Départemental 2</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="academy-title">ÉCOLE DE FOOT</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Format</th>
+                <th>Niveaux (Plateaux &amp; Critériums)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>U13</td><td>Foot à 8</td><td>Critérium Régional (Élite) / D1 / D3</td></tr>
+              <tr><td>U12</td><td>Foot à 8</td><td>Critérium Régional (Élite) / D1 / D2</td></tr>
+              <tr><td>U11</td><td>Foot à 8</td><td>Niveau “Espoir” (Haut) / Niveau “Bourgeon”</td></tr>
+              <tr><td>U10</td><td>Foot à 8</td><td>Niveau “Espoir” / Niveau “Débutant”</td></tr>
+              <tr><td>U9</td><td>Foot à 5</td><td>Plateaux District (Secteur Nord)</td></tr>
+              <tr><td>U8</td><td>Foot à 5</td><td>Plateaux District</td></tr>
+              <tr><td>U6 / U7</td><td>Foot à 4</td><td>“Baby Ballon” &amp; Plateaux d’éveil</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+    FIN DE LA SECTION "PÔLE MASCULIN" (NOTION DU COURS)
+    - On utilise des tableaux HTML (<table>, <tr>, <th>, <td>) pour structurer les catégories.
+    - <thead> et <tbody> : séparent l'en-tête et le corps du tableau (bonne pratique).
+    - <br> dans une cellule : force un retour à la ligne.
+    - Les classes (table-dark, table-wrap...) servent uniquement au CSS (mise en forme).
+    -->
+
+    <!-- ====================== PÔLE FÉMININ ====================== -->
+    <section class="section academy-block academy-women">
+      <div class="container">
+        <div class="academy-head">
+          <div>
+            <h1 class="page-title">ACADÉMIE</h1>
+            <p class="page-sub">Pôle féminin</p>
+          </div>
+        </div>
+
+        <h2 class="academy-title">SENIOR</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Équipe</th>
+                <th>Niveau / Championnat</th>
+                <th>Coach</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Seniors F</td>
+                <td>Équipe A</td>
+                <td>Division 3 Féminine (D3)</td>
+                <td>Sarah Bouhaddi</td>
+              </tr>
+              <tr>
+                <td>Seniors F</td>
+                <td>Équipe B</td>
+                <td>Régional 2</td>
+                <td>Gabriel Zakuani</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 class="academy-title">FORMATION &amp; JEUNES</h2>
+        <div class="table-wrap">
+          <table class="table-dark">
+            <thead>
+              <tr>
+                <th>Catégorie</th>
+                <th>Équipe</th>
+                <th>Niveau / Championnat</th>
+                <th>Format</th>
+                <th>Coach Principal</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>U20</td><td>Élite</td><td>Régional 1</td><td>Foot à 11</td><td>Serge Mukendi</td></tr>
+
+              <tr><td>U19</td><td>Nationaux</td><td>National U19</td><td>Foot à 11</td><td>Christopher Oualembo</td></tr>
+              <tr><td>U19</td><td>Régionaux</td><td>Régional 1</td><td>Foot à 11</td><td>Adrien Bonnet</td></tr>
+
+              <tr><td>U18</td><td>Régionaux</td><td>Régional 1</td><td>Foot à 11</td><td>Guy Lusadisu</td></tr>
+
+              <tr><td>U17</td><td>Nationaux</td><td>National U17</td><td>Foot à 11</td><td>Michel Tshimanga</td></tr>
+              <tr><td>U17</td><td>Régionaux</td><td>Régional 2</td><td>Foot à 11</td><td>Pierre Durand</td></tr>
+
+              <tr><td>U16</td><td>Régionaux</td><td>Régional 2</td><td>Foot à 11</td><td>Cédric Malanda</td></tr>
+
+              <tr><td>U15</td><td>Élite</td><td>Régional 1</td><td>Foot à 11</td><td>Resp. Pré-formation</td></tr>
+              <tr><td>U14</td><td>Élite</td><td>Régional 2</td><td>Foot à 11</td><td>Resp. Pré-formation</td></tr>
+
+              <tr><td>U13</td><td>Élite</td><td>Critérium Régional</td><td>Foot à 8</td><td>Pôle Élite EdF</td></tr>
+              <tr><td>U12</td><td>Élite</td><td>Départemental 1</td><td>Foot à 8</td><td>Pôle Élite EdF</td></tr>
+
+              <tr><td>U11</td><td>Perfectionnement</td><td>Niveau 1</td><td>Foot à 8</td><td>École de Foot</td></tr>
+              <tr><td>U10</td><td>Perfectionnement</td><td>Niveau 1</td><td>Foot à 8</td><td>École de Foot</td></tr>
+
+              <tr><td>U9 / U8</td><td>Initiation</td><td>Plateaux</td><td>Foot à 5</td><td>École de Foot</td></tr>
+              <tr><td>U7 / U6</td><td>Éveil</td><td>Baby-Foot</td><td>Foot à 5</td><td>École de Foot</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+    FIN DE LA SECTION "PÔLE FÉMININ" (NOTION DU COURS)
+    - Même principe que la section masculine : titres (<h1>, <h2>), paragraphes (<p>), tableaux.
+    - "&amp;" dans le HTML = caractère spécial "&" (obligatoire pour ne pas casser le code).
+    -->
+
+    <!-- PARTENAIRES (comme tes autres pages) -->
+    <section class="section section-footerpanel">
+      <div class="container">
+        <h2 class="partners-title">ILS NOUS SOUTIENNENT</h2>
+        <p class="partners-sub">Depuis 2018</p>
+        <div class="partners-row">
+          <img src="image/logo.partenaire1.png" alt="Partenaire Banque du Fleuve">
+          <img src="image/logo.partenaire2.png" alt="Partenaire Rumba Telecom">
+          <img src="image/logo.partenaire3.png" alt="Partenaire Onyx Sport">
+          <img src="image/logo.partenaire4.png" alt="Partenaire Sapeur Prestige">
+          <img src="image/logo.partenaire5.png" alt="Partenaire Eau de source Nganda">
+          <img src="image/logo.partenaire.png" alt="Partenaire Mairie de Saint-Denis">
+        </div>
+      </div>
+    </section>
+
+<!--
+FIN DU PANNEAU PARTENAIRES (NOTION DU COURS)
+- Série d'images (<img>) : l'attribut alt décrit l'image (utile si elle ne charge pas + accessibilité).
+- Cette section sert souvent de "footer" visuel.
+-->
+
+
+
+  </main>
+</body>
+</html>
